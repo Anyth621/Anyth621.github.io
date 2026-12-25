@@ -141,6 +141,9 @@
       </table>`;
 
     $('#mainlineModal').classList.remove('hidden');
+    if (document.body.classList.contains('compact-mode')) {
+      try { history.pushState({ mlModal: true }, ''); } catch { /* ignore */ }
+    }
     // Bind hover K-line chart inside modal
     const modalStocks = (ml.members || []).map((m) => {
       const ref = (DATA.rankings.L1 || []).find((x) => x.code === m.code) || (DATA.rankings.L2 || []).find((x) => x.code === m.code);
@@ -175,10 +178,20 @@
       const active = lg.id === state.logicId ? 'active' : '';
       const ph = lg.status === 'placeholder' ? 'placeholder' : '';
       const displayName = lg.id === 'L1' ? '拔神（测试）' : lg.name;
-      return `<button class="logic-tab ${active} ${ph}" data-logic="${lg.id}">
-        <span class="logic-pill">${lg.id}</span>
-        <span>${displayName}</span>
-      </button>`;
+      const subHtml = `
+        <div class="logic-accordion-sub ${lg.id === state.logicId ? 'open' : ''}" data-parent-logic="${lg.id}">
+          <button type="button" class="acc-sub-btn" data-acc-logic="${lg.id}" data-acc-view="rankings">个股打分排行</button>
+          <button type="button" class="acc-sub-btn" data-acc-logic="${lg.id}" data-acc-view="plans">盘前盘后预案</button>
+          <button type="button" class="acc-sub-btn" data-acc-logic="${lg.id}" data-acc-view="backtest">历史回测（近三月）</button>
+          <button type="button" class="acc-sub-btn" data-acc-logic="${lg.id}" data-acc-view="logic">逻辑说明书与迭代</button>
+        </div>`;
+      return `<div class="logic-tab-wrap">
+        <button class="logic-tab ${active} ${ph}" data-logic="${lg.id}">
+          <span class="logic-pill">${lg.id}</span>
+          <span>${displayName}</span>
+        </button>
+        ${subHtml}
+      </div>`;
     }).join('');
     $('#logicTabs').innerHTML = html;
 
@@ -187,8 +200,35 @@
 
     document.querySelectorAll('.logic-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
-        state.logicId = btn.dataset.logic;
+        const clickedId = btn.dataset.logic;
+        if (document.body.classList.contains('compact-mode') && document.body.classList.contains('compact-home')) {
+          const sub = btn.parentElement?.querySelector('.logic-accordion-sub');
+          const wasOpen = sub?.classList.contains('open');
+          document.querySelectorAll('.logic-accordion-sub').forEach((el) => el.classList.remove('open'));
+          document.querySelectorAll('.logic-tab').forEach((el) => el.classList.remove('active'));
+          state.logicId = clickedId;
+          if (!wasOpen && sub) {
+            btn.classList.add('active');
+            sub.classList.add('open');
+          }
+          return;
+        }
+        state.logicId = clickedId;
         renderLogicTabs();
+        renderActiveView();
+      });
+    });
+
+    document.querySelectorAll('.acc-sub-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.logicId = btn.dataset.accLogic;
+        state.view = btn.dataset.accView;
+        renderLogicTabs();
+        document.querySelectorAll('.nav-tab').forEach((b) => b.classList.toggle('active', b.dataset.view === state.view));
+        document.querySelectorAll('.view-panel').forEach((p) => p.classList.toggle('active', p.id === `view-${state.view}`));
+        document.body.classList.remove('compact-home');
+        document.body.classList.add('compact-subpage');
+        try { history.pushState({ compactView: state.view }, ''); } catch { /* ignore */ }
         renderActiveView();
       });
     });
@@ -200,8 +240,33 @@
         state.view = btn.dataset.view;
         document.querySelectorAll('.nav-tab').forEach((b) => b.classList.toggle('active', b === btn));
         document.querySelectorAll('.view-panel').forEach((p) => p.classList.toggle('active', p.id === `view-${state.view}`));
+        if (document.body.classList.contains('compact-mode')) {
+          document.body.classList.remove('compact-home');
+          document.body.classList.add('compact-subpage');
+          try { history.pushState({ compactView: state.view }, ''); } catch { /* ignore */ }
+        }
         renderActiveView();
       });
+    });
+    const backBtn = $('#btnCompactBack');
+    if (backBtn) {
+      backBtn.addEventListener('click', () => {
+        document.body.classList.remove('compact-subpage');
+        document.body.classList.add('compact-home');
+        window.scrollTo(0, 0);
+      });
+    }
+    window.addEventListener('popstate', () => {
+      const mlModal = $('#mainlineModal');
+      if (mlModal && !mlModal.classList.contains('hidden')) {
+        mlModal.classList.add('hidden');
+        return;
+      }
+      if (document.body.classList.contains('compact-mode') && document.body.classList.contains('compact-subpage')) {
+        document.body.classList.remove('compact-subpage');
+        document.body.classList.add('compact-home');
+        window.scrollTo(0, 0);
+      }
     });
   }
 
@@ -362,6 +427,7 @@
       <tbody>${rows || '<tr><td colspan="7" style="text-align:center;padding:30px;color:#8b93a7;">无匹配标的</td></tr>'}</tbody>
     </table>`;
 
+    renderRankingCards(filtered);
     bindHoverCharts(filtered);
     document.querySelectorAll('.star-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -370,6 +436,112 @@
         saveStars();
         renderRankings();
       });
+    });
+  }
+
+  function isCompactMode() {
+    return window.innerWidth <= 980 || (window.innerHeight > window.innerWidth && window.innerWidth <= 1120);
+  }
+
+  function syncCompactMode() {
+    const compact = isCompactMode();
+    const changed = document.body.classList.contains('compact-mode') !== compact;
+    document.body.classList.toggle('compact-mode', compact);
+    if (compact) {
+      if (!document.body.classList.contains('compact-subpage')) {
+        document.body.classList.add('compact-home');
+      }
+    } else {
+      document.body.classList.remove('compact-home', 'compact-subpage');
+    }
+    const deck = $('#rankingCardDeck');
+    if (deck) deck.classList.toggle('hidden', !compact);
+    if (changed && state.view === 'rankings') renderRankings();
+  }
+
+  function renderRankingCards(filtered) {
+    const deck = $('#rankingCardDeck');
+    if (!deck) return;
+    if (!document.body.classList.contains('compact-mode')) {
+      deck.classList.add('hidden');
+      return;
+    }
+    deck.classList.remove('hidden');
+    if (!filtered.length) {
+      deck.innerHTML = '<div class="empty-state"><h3>无匹配标的</h3><p>请切换日期或逻辑查看</p></div>';
+      return;
+    }
+    const total = filtered.length;
+    deck.innerHTML = filtered.map((s, idx) => {
+      const pctCls = s.pct >= 0 ? 'up' : 'down';
+      const stars = '★'.repeat(s.tier.stars);
+      const isMulti = Boolean(s.isMultiLogic && s.matchedLogics?.length > 1);
+      const logicTags = (s.matchedLogics || [s.logicId]).map((id) => `<span class="tag-logic tag-logic-${id}">${id}</span>`).join('');
+      const multiTag = isMulti ? '<span class="tag-multi">多逻辑共振</span>' : '';
+      const limitTag = s.limitUps > 0 ? `<span class="limit-badge">${s.limitUps}连板</span>` : '';
+      const isStar = starredSet.has(s.code);
+      const reasons = (s.selectReasons || []).map((r) => `<span class="cond-chip">${r}</span>`).join('');
+      const exitLine = (s.exitConditions || []).slice(0, 2).join(' ｜ ');
+      const emUrl = eastmoneyUrl(s.code);
+      return `<article class="stock-card ${isMulti ? 'card-multi' : ''}">
+        <div class="sc-top">
+          <div class="sc-score-wrap">
+            <div class="sc-score-num" style="color:${s.tier.color}">${s.score}</div>
+            <div class="sc-score-meta">
+              <span class="sc-rank">#${s.rank}</span>
+              <span class="stars">${stars}</span>
+            </div>
+          </div>
+          <div class="sc-page-badge">${idx + 1}/${total}</div>
+        </div>
+        <div class="sc-hero-center">
+          <div class="sc-name-row">
+            <button class="star-btn ${isStar ? 'starred' : ''}" data-star="${s.code}" title="收藏明日自选">${isStar ? '★' : '☆'}</button>
+            <a class="stock-link ${isMulti ? 'multi-name' : ''}" href="${emUrl}" target="_blank" rel="noopener">${s.name}</a>
+            ${limitTag}
+          </div>
+          <div class="sc-sub-hero">${s.code} · ${s.industry}${s.floatCapYi ? ` · 流通${s.floatCapYi}亿` : ''}</div>
+          <div class="stock-tags sc-tags-hero">${logicTags}${multiTag}</div>
+        </div>
+        <div class="sc-conds">
+          <div class="cond-group">
+            <div class="cond-label">选股条件</div>
+            <div class="sc-chips-wrap">${reasons || '<span class="cond-chip">趋势活跃跟踪</span>'}</div>
+          </div>
+          <div class="cond-group" style="margin-bottom:0;">
+            <div class="cond-label">离场条件</div>
+            <div class="exit-line">${exitLine}</div>
+          </div>
+        </div>
+        <div class="sc-bottom-half">
+          <div class="sc-levels-col">
+            <div class="sc-lvl price"><span class="sc-lvl-k">现价</span><span class="sc-lvl-v">${s.close.toFixed(2)}</span></div>
+            <div class="sc-lvl"><span class="sc-lvl-k">涨跌</span><span class="sc-lvl-v ${pctCls}">${fmtPct(s.pct)}</span></div>
+            <div class="sc-lvl"><span class="sc-lvl-k">额/换</span><span class="sc-lvl-v" style="font-size:11px;">${s.amountYi}亿/${s.turnover}%</span></div>
+            <div class="sc-lvl sweet"><span class="sc-lvl-k">甜点</span><span class="sc-lvl-v">${s.sweetSpot.toFixed(2)}</span></div>
+            <div class="sc-lvl confirm"><span class="sc-lvl-k">确认</span><span class="sc-lvl-v">${s.confirmPrice.toFixed(2)}</span></div>
+            <div class="sc-lvl stop"><span class="sc-lvl-k">止损</span><span class="sc-lvl-v">${s.stopLoss.toFixed(2)}</span></div>
+            <div class="sc-lvl"><span class="sc-lvl-k">压力</span><span class="sc-lvl-v">${s.resistance.toFixed(2)}</span></div>
+            <div class="sc-lvl space"><span class="sc-lvl-k">空间</span><span class="sc-lvl-v">+${s.predictedSpacePct}%</span></div>
+          </div>
+          <div class="sc-chart-col">
+            <canvas class="sc-kline-canvas" data-code="${s.code}" width="320" height="430"></canvas>
+          </div>
+        </div>
+      </article>`;
+    }).join('');
+
+    // Render transparent compact K-line main chart + 4 sub-charts filling the entire bottom-right 2/3 × 1/2 region
+    deck.querySelectorAll('.sc-kline-canvas').forEach((canvas) => {
+      const code = canvas.dataset.code;
+      const stock = filtered.find((x) => x.code === code);
+      const kl = DATA.klines[code] || DATA.mainlineKlines?.[code] || DATA.prevDay?.klines?.[code];
+      if (stock && kl && kl.length) {
+        const box = canvas.parentElement;
+        const cw = Math.max(220, Math.round((box?.clientWidth || 260) - 4));
+        const ch = Math.max(260, Math.round((box?.clientHeight || 380) - 4));
+        window.XXCharts.renderHoverKline(canvas, kl, stock, { transparent: true, compact: true, bars: 20, width: cw, height: ch });
+      }
     });
   }
 
@@ -673,8 +845,22 @@
     };
 
     document.querySelectorAll('.cal-cell').forEach((cell) => {
-      cell.addEventListener('click', () => showDay(Number(cell.dataset.idx)));
-      cell.addEventListener('mouseenter', () => showDay(Number(cell.dataset.idx)));
+      cell.addEventListener('click', () => {
+        const idx = Number(cell.dataset.idx);
+        showDay(idx);
+        if (document.body.classList.contains('compact-mode')) {
+          const d = visibleDays[idx];
+          const modal = $('#btDetailModal');
+          if (d && modal) {
+            $('#btModalTitle').textContent = `${d.date} · 当日交易与持仓明细`;
+            $('#btModalBody').innerHTML = detail.innerHTML;
+            modal.classList.remove('hidden');
+          }
+        }
+      });
+      cell.addEventListener('mouseenter', () => {
+        if (!document.body.classList.contains('compact-mode')) showDay(Number(cell.dataset.idx));
+      });
     });
     showDay(visibleDays.length - 1);
     window.XXCharts.renderEquityCurve($('#equityCanvas'), visibleDays);
@@ -740,5 +926,12 @@
       </div>`;
   }
 
+  syncCompactMode();
+  window.addEventListener('resize', syncCompactMode);
+  const btModal = $('#btDetailModal');
+  if (btModal) {
+    $('#btModalClose')?.addEventListener('click', () => btModal.classList.add('hidden'));
+    btModal.addEventListener('click', (e) => { if (e.target === btModal) btModal.classList.add('hidden'); });
+  }
   init();
 })();

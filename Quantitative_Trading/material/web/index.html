@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=1440" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>小小复盘 · A股量化复盘终端</title>
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -38,7 +38,8 @@
   </section>
 
   <!-- View Navigation Tabs -->
-  <nav class="view-nav">
+  <nav class="view-nav" id="viewNav">
+    <button type="button" class="nav-back-btn" id="btnCompactBack" title="返回复盘首页">← 首页</button>
     <button class="nav-tab active" data-view="rankings">个股打分排行</button>
     <button class="nav-tab" data-view="plans">盘前盘后预案</button>
     <button class="nav-tab" data-view="backtest">历史回测（近三月）</button>
@@ -77,6 +78,7 @@
         <img src="./assets/mirror_corner_gold.png" alt="" class="table-corner tc-br" aria-hidden="true" draggable="false" />
         <div class="table-wrap" id="rankingTableWrap"></div>
       </div>
+      <div class="card-deck hidden" id="rankingCardDeck" aria-label="个股卡牌翻页视图"></div>
     </section>
 
     <!-- View 2: Pre/Post Market Plans -->
@@ -116,6 +118,17 @@
       <div class="logic-doc-grid" id="logicDocContainer"></div>
     </section>
   </main>
+
+  <!-- Backtest Day Detail Modal (used in compact / portrait mode) -->
+  <div class="modal-backdrop hidden" id="btDetailModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div class="modal-title" id="btModalTitle">当日交易与持仓详细信息</div>
+        <button class="modal-close" id="btModalClose" title="关闭">✕</button>
+      </div>
+      <div id="btModalBody"></div>
+    </div>
+  </div>
 
   <!-- Mainline Detail Modal -->
   <div class="modal-backdrop hidden" id="mainlineModal">

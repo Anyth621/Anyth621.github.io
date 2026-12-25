@@ -510,3 +510,486 @@ body::after {
   0% { transform: scale(1.01) translate3d(0, 0, 0); opacity: 0.34; }
   100% { transform: scale(1.04) translate3d(0, -6px, 0); opacity: 0.52; }
 }
+
+/* ==================== Compact / Portrait Mode (triggered when table cannot show 选股条件 & 离场条件) ==================== */
+.nav-back-btn { display: none; }
+/* Accordion sub-menu hidden on desktop & sub-pages; shown directly beneath active logic on compact home */
+.logic-accordion-sub { display: none; }
+.logic-tab-wrap { display: contents; }
+.card-deck.hidden { display: none; }
+
+body.compact-mode {
+  font-size: 14px;
+  overflow-x: hidden;
+}
+body.compact-mode::before {
+  background: url('./assets/bg_portrait.jpg') center center / cover no-repeat;
+}
+body.compact-mode::after {
+  display: none;
+}
+
+/* Home screen: exact wireframe layout (图二) — Orange Top, Yellow Full, Green Left, Red+Purple Right */
+body.compact-mode.compact-home {
+  min-height: 100dvh;
+  max-width: 580px;
+  margin: 0 auto;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  grid-template-rows: auto auto auto auto;
+  grid-template-areas:
+    "brand brand"
+    "tickers tickers"
+    "mainlines logic"
+    "mainlines nav";
+  gap: 16px 14px;
+  padding: 28px 20px;
+  align-content: center;
+  justify-content: center;
+}
+body.compact-mode.compact-home .wcl-header,
+body.compact-mode.compact-home .header-left,
+body.compact-mode.compact-home .header-right,
+body.compact-mode.compact-home .logic-bar {
+  display: contents;
+}
+body.compact-mode.compact-home .main-container,
+body.compact-mode.compact-home #btnRefresh,
+body.compact-mode.compact-home .logic-tagline,
+body.compact-mode.compact-home .brand-sub {
+  display: none;
+}
+
+/* Orange: Title + Date centered at top */
+body.compact-mode.compact-home .brand {
+  grid-area: brand;
+  justify-content: center;
+  text-align: center;
+}
+body.compact-mode.compact-home .brand-title {
+  font-size: 32px;
+  letter-spacing: 0.08em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.75);
+}
+body.compact-mode.compact-home .brand-meta {
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+/* Yellow: 4 index tickers full width */
+body.compact-mode.compact-home .ticker-bar {
+  grid-area: tickers;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+body.compact-mode.compact-home .ticker-item {
+  justify-content: space-between;
+  padding: 9px 10px;
+  font-size: 13px;
+  background: rgba(12, 16, 26, 0.62);
+  border-color: rgba(229, 204, 128, 0.34);
+}
+
+/* Green: Mainlines stacked vertically on left column with bold 主线 heading */
+body.compact-mode.compact-home .mainline-strip {
+  grid-area: mainlines;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 9px;
+  overflow-y: auto;
+  padding-top: 2px;
+  padding-right: 2px;
+  scrollbar-width: none;
+}
+body.compact-mode.compact-home .mainline-strip::before {
+  content: '主线';
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+  padding-bottom: 4px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85), 0 0 12px rgba(234, 210, 141, 0.35);
+}
+body.compact-mode.compact-home .mainline-strip::-webkit-scrollbar { display: none; }
+body.compact-mode.compact-home .ml-pill {
+  width: 100%;
+  padding: 10px 11px;
+  font-size: 13px;
+  background: rgba(12, 16, 26, 0.64);
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+}
+body.compact-mode.compact-home .ml-temp { font-size: 15px; }
+body.compact-mode.compact-home .ml-name { font-size: 14px; }
+body.compact-mode.compact-home .ml-advice {
+  max-width: 100%;
+  white-space: normal;
+  font-size: 11px;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Red: Logic switcher top-right with bold 逻辑 heading */
+body.compact-mode.compact-home .logic-tabs {
+  grid-area: logic;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding-top: 2px;
+}
+body.compact-mode.compact-home .logic-tabs::before {
+  content: '逻辑';
+  display: block;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+  padding-bottom: 4px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.85), 0 0 12px rgba(234, 210, 141, 0.35);
+}
+body.compact-mode.compact-home .logic-tab {
+  width: 100%;
+  justify-content: center;
+  padding: 12px 10px;
+  font-size: 15px;
+  background: rgba(12, 16, 26, 0.68);
+}
+
+/* Purple: hide standalone view-nav on compact home (expanded inline under L1/L2 instead!) */
+body.compact-mode.compact-home .view-nav { display: none; }
+body.compact-mode.compact-home .logic-tab-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  width: 100%;
+}
+body.compact-mode.compact-home .logic-accordion-sub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  width: 88%;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  margin-top: 0;
+  transition: max-height 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.22s ease, margin-top 0.22s ease;
+}
+body.compact-mode.compact-home .logic-accordion-sub.open {
+  max-height: 280px;
+  opacity: 1;
+  margin-top: 8px;
+}
+.acc-sub-btn {
+  width: 100%;
+  background: rgba(14, 19, 30, 0.72);
+  border: 1px solid rgba(229, 204, 128, 0.42);
+  border-radius: 7px;
+  color: var(--text-main);
+  padding: 10px 8px;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+.acc-sub-btn:hover,
+.acc-sub-btn:active {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: rgba(24, 32, 48, 0.85);
+}
+
+/* Sub-page mode: hide header & logic bar, pin view-nav + back button to VERY TOP */
+body.compact-mode.compact-subpage .wcl-header,
+body.compact-mode.compact-subpage .logic-bar { display: none; }
+body.compact-mode.compact-subpage .view-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 8px;
+  height: 48px;
+  background: rgba(10, 14, 22, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-bright);
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  white-space: nowrap;
+  scrollbar-width: none;
+}
+body.compact-mode.compact-subpage .view-nav::-webkit-scrollbar { display: none; }
+body.compact-mode.compact-subpage .nav-back-btn {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  background: rgba(229, 204, 128, 0.14);
+  border: 1px solid rgba(229, 204, 128, 0.55);
+  color: var(--gold);
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-right: 4px;
+  cursor: pointer;
+}
+body.compact-mode.compact-subpage .nav-tab {
+  padding: 12px 10px;
+  font-size: 13px;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+body.compact-mode.compact-subpage .main-container {
+  margin: 56px auto 14px;
+  padding: 0 8px;
+}
+
+/* Hide 图3 (search input & filter pills) in portrait mode */
+body.compact-mode #searchInput,
+body.compact-mode #filterPills,
+body.compact-mode .panel-toolbar .toolbar-title { display: none; }
+body.compact-mode .panel-toolbar { margin-bottom: 8px; }
+body.compact-mode .toolbar-controls { width: 100%; justify-content: flex-start; }
+
+/* Tab 1: Full-fit vertical scroll-snap card deck (NO internal card scrolling!) */
+body.compact-mode .table-frame { display: none; }
+body.compact-mode .card-deck {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: calc(100dvh - 104px);
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
+  -webkit-overflow-scrolling: touch;
+  padding: 0 0 6px;
+  scrollbar-width: none;
+}
+body.compact-mode .card-deck::-webkit-scrollbar { display: none; }
+
+.stock-card {
+  position: relative;
+  flex: 0 0 100%;
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 10px 8px;
+  border-radius: 12px;
+  border: 1px solid rgba(229, 204, 128, 0.58);
+  box-shadow: 0 12px 28px rgba(4, 7, 13, 0.65);
+  background-color: #0a0e16;
+  background-image:
+    linear-gradient(180deg, rgba(8, 12, 19, 0.55) 0%, rgba(8, 12, 19, 0.68) 52%, rgba(8, 12, 19, 0.78) 100%),
+    url('./assets/bg_mirror.jpg');
+  background-position: center center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+.stock-card.card-multi {
+  border-color: rgba(255, 159, 28, 0.85);
+  box-shadow: 0 12px 28px rgba(255, 140, 0, 0.22), inset 0 0 0 1px rgba(255, 184, 77, 0.35);
+}
+
+/* Top bar: Score+Stars TOP-LEFT (enlarged), Page badge TOP-RIGHT */
+.sc-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 8px;
+  padding-bottom: 4px;
+  flex-shrink: 0;
+}
+.sc-score-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.sc-score-num { font-family: var(--mono); font-size: 40px; font-weight: 900; line-height: 1; }
+.sc-score-meta { display: flex; flex-direction: column; gap: 2px; }
+.sc-rank { font-family: var(--mono); font-size: 15px; font-weight: 800; color: #fff; }
+.sc-score-meta .stars { font-size: 13px; letter-spacing: 0.8px; }
+
+/* Centered Hero Identity inside the upper mirror area (orange circle) */
+.sc-hero-center {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  padding: 6px 8px;
+}
+.sc-name-row { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: nowrap; }
+.sc-name-row .star-btn { font-size: 24px; }
+.sc-name-row .stock-link {
+  font-size: 32px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9), 0 0 18px rgba(255, 184, 77, 0.35);
+}
+.sc-sub-hero { font-size: 14px; color: #cbd5e1; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.95); }
+.sc-tags-hero { justify-content: center; gap: 6px; }
+.sc-tags-hero .tag-logic,
+.sc-tags-hero .tag-multi { font-size: 12px; padding: 3px 8px; }
+
+.sc-page-badge {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--gold);
+  background: rgba(12, 16, 26, 0.8);
+  border: 1px solid rgba(229, 204, 128, 0.45);
+  padding: 2px 8px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+
+/* Conditions sit tightly right above the bottom half (enlarged text) */
+.sc-conds {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background: rgba(10, 14, 22, 0.56);
+  border: 1px solid rgba(229, 204, 128, 0.22);
+  border-radius: 8px;
+  padding: 9px 11px;
+}
+.sc-chips-wrap { display: flex; flex-wrap: wrap; gap: 5px; }
+.sc-conds .cond-label { font-size: 11px; color: var(--gold); }
+.sc-conds .cond-chip { font-size: 13px; padding: 3px 8px; margin: 0; }
+.sc-conds .exit-line { font-size: 13px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* Bottom 50% height: Left 1/3 Price Stack | Right 2/3 Transparent K-line */
+.sc-bottom-half {
+  flex: 0 0 50%;
+  height: 50%;
+  min-height: 220px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 6px;
+  align-items: stretch;
+}
+.sc-levels-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3px;
+  min-width: 0;
+}
+.sc-lvl {
+  flex: 1 1 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+  background: rgba(12, 16, 26, 0.56);
+  border: 1px solid rgba(229, 204, 128, 0.2);
+  border-radius: 5px;
+  padding: 0 6px;
+  font-family: var(--mono);
+  min-height: 0;
+}
+.sc-lvl-k { font-size: 10px; color: var(--text-muted); font-family: inherit; white-space: nowrap; }
+.sc-lvl-v { font-size: 13px; font-weight: 800; color: #fff; white-space: nowrap; }
+.sc-lvl.price { border-color: rgba(255, 255, 255, 0.3); }
+.sc-lvl.sweet { border-color: rgba(56, 189, 248, 0.5); }
+.sc-lvl.sweet .sc-lvl-v { color: #7dd3fc; }
+.sc-lvl.confirm { border-color: rgba(163, 53, 238, 0.5); }
+.sc-lvl.confirm .sc-lvl-v { color: #d8b4fe; }
+.sc-lvl.stop { border-color: rgba(239, 68, 68, 0.5); }
+.sc-lvl.stop .sc-lvl-v { color: #fca5a5; }
+.sc-lvl.space { border-color: rgba(234, 210, 141, 0.65); background: linear-gradient(135deg, rgba(180, 130, 35, 0.28), rgba(160, 45, 45, 0.3)); }
+.sc-lvl.space .sc-lvl-v { color: var(--gold); }
+
+.sc-chart-col {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  background: rgba(10, 14, 22, 0.22);
+  border: 1px solid rgba(229, 204, 128, 0.28);
+  border-radius: 6px;
+  padding: 2px;
+  overflow: hidden;
+  min-width: 0;
+}
+.sc-chart-col canvas {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  display: block;
+}
+
+/* Tab 2: Pre/Post Market Plans stacked vertically & enlarged */
+body.compact-mode .plans-grid,
+body.compact-mode .logic-doc-grid {
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+body.compact-mode .plans-grid .card { padding: 16px; font-size: 15px; }
+body.compact-mode .plans-grid .card-header { font-size: 17px; }
+body.compact-mode .plans-grid .plan-summary { font-size: 15px; line-height: 1.65; }
+body.compact-mode .plans-grid .plan-list li { padding: 12px 14px; font-size: 15px; line-height: 1.6; }
+
+/* Tab 3: Backtest KPI strip horizontally swipeable (shows first 3, swipe for 日均仓位 / 成交笔数) */
+body.compact-mode .kpi-strip {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  gap: 8px;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+body.compact-mode .kpi-strip::-webkit-scrollbar { display: none; }
+body.compact-mode .kpi-card {
+  flex: 0 0 calc((100% - 16px) / 3);
+  min-width: 126px;
+  scroll-snap-align: start;
+  padding: 10px 10px;
+}
+body.compact-mode .kpi-label { font-size: 11px; }
+body.compact-mode .kpi-value { font-size: 18px; }
+
+/* Tab 3: Hide inline right-side detail card (clicking a calendar day opens #btDetailModal popup) */
+body.compact-mode .backtest-layout { grid-template-columns: 1fr; }
+body.compact-mode .detail-card { display: none; }
+body.compact-mode .calendar-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+body.compact-mode .cal-cell { padding: 6px; }
+body.compact-mode .cal-pct { font-size: 13px; }
+body.compact-mode .cal-stock-tag { font-size: 9px; }
+
+/* Modals fit cleanly on portrait screens */
+body.compact-mode .modal-backdrop { padding: 0; }
+body.compact-mode .modal-card { width: 100%; max-height: 100dvh; min-height: 100dvh; border-radius: 0; padding: 16px 14px; overflow-x: auto; overflow-y: auto; border: none; }
+body.compact-mode #mainlineModal .modal-title { font-size: 26px; line-height: 1.3; }
+body.compact-mode #mainlineModal .muted { font-size: 16px; line-height: 1.5; }
+body.compact-mode #mainlineModal .modal-close { width: 42px; height: 42px; font-size: 22px; flex-shrink: 0; }
+body.compact-mode #mainlineModal .plan-summary { font-size: 16px; line-height: 1.6; padding: 12px 14px; }
+body.compact-mode #mainlineModal .ml-retreat-warn { font-size: 15px; line-height: 1.5; padding: 10px 12px; }
+body.compact-mode #mainlineModal .ml-table { font-size: 15px; line-height: 1.5; }
+body.compact-mode #mainlineModal .ml-table th { font-size: 14px; padding: 12px 8px; }
+body.compact-mode #mainlineModal .ml-table td { padding: 14px 8px; white-space: normal; word-break: break-word; line-height: 1.5; }
+body.compact-mode #mainlineModal .role-badge { font-size: 14px; padding: 4px 8px; }
+body.compact-mode #mainlineModal .stock-link { font-size: 17px; }

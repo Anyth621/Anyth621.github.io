@@ -27,38 +27,52 @@ window.XXCharts = (() => {
     ctx.stroke();
   }
 
-  function renderHoverKline(canvas, klines, stock) {
-    const W = 620;
-    const H = 470;
+  function renderHoverKline(canvas, klines, stock, opts = {}) {
+    const compact = Boolean(opts.compact);
+    const W = opts.width || (compact ? 320 : 620);
+    const H = opts.height || (compact ? 430 : 470);
     const ctx = setupHiDPI(canvas, W, H);
-    ctx.fillStyle = '#0e1017';
-    ctx.fillRect(0, 0, W, H);
+    if (opts.transparent) {
+      ctx.clearRect(0, 0, W, H);
+    } else {
+      ctx.fillStyle = '#0e1017';
+      ctx.fillRect(0, 0, W, H);
+    }
     if (!klines || !klines.length) return;
 
-    const data = klines.slice(-45);
-    const padL = 8;
-    const padR = 52;
+    const data = klines.slice(-(opts.bars || (compact ? 22 : 45)));
+    const padL = compact ? 6 : 8;
+    const padR = compact ? 44 : 52;
     const plotW = W - padL - padR;
     const step = plotW / data.length;
-    const barW = Math.max(3, Math.min(9, step * 0.65));
+    const barW = Math.max(compact ? 4 : 3, Math.min(compact ? 11 : 9, step * 0.68));
     const xOf = (i) => padL + i * step + step / 2;
 
-    // Panel vertical layout
-    const panels = {
-      main: { top: 10, h: 175 },
-      vol:  { top: 196, h: 52 },
-      macd: { top: 260, h: 58 },
-      kdj:  { top: 330, h: 58 },
-      rsi:  { top: 400, h: 58 }
-    };
+    // Panel vertical layout (scales cleanly to fill the full canvas height)
+    const panels = compact
+      ? {
+          main: { top: 6, h: Math.round(H * 0.39) },
+          vol:  { top: Math.round(H * 0.415), h: Math.round(H * 0.115) },
+          macd: { top: Math.round(H * 0.55), h: Math.round(H * 0.13) },
+          kdj:  { top: Math.round(H * 0.70), h: Math.round(H * 0.13) },
+          rsi:  { top: Math.round(H * 0.85), h: Math.round(H * 0.13) }
+        }
+      : {
+          main: { top: 10, h: 175 },
+          vol:  { top: 196, h: 52 },
+          macd: { top: 260, h: 58 },
+          kdj:  { top: 330, h: 58 },
+          rsi:  { top: 400, h: 58 }
+        };
 
+    const labelFont = compact ? '12px Consolas, monospace' : '10px Consolas, monospace';
     const drawPanelFrame = (p, label) => {
-      ctx.strokeStyle = '#222634';
+      ctx.strokeStyle = 'rgba(255,255,255,0.12)';
       ctx.lineWidth = 1;
       ctx.strokeRect(padL, p.top, plotW, p.h);
-      ctx.fillStyle = '#8b93a7';
-      ctx.font = '10px Consolas, monospace';
-      ctx.fillText(label, padL + 4, p.top + 11);
+      ctx.fillStyle = '#aeb6c8';
+      ctx.font = labelFont;
+      ctx.fillText(label, padL + 4, p.top + (compact ? 13 : 11));
     };
 
     // --- 1. Main K-Line + MA5/10/20 (L1) OR EXPMA 5/10/20/60 (L2) ---
