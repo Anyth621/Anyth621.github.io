@@ -1,0 +1,296 @@
+:root {
+  --sky-deep: #1b4f82;
+  --ice-blue: #b8eeff;
+  --cream-gold: #fff0b8;
+  --amber-glow: #ffba52;
+  --crimson-accent: #ff5b6e;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--sky-deep);
+  font-family: 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.viewport {
+  position: relative;
+  width: 100vw;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+/* Fullscreen cover stage sized precisely by JS to bg_sky.jpg ratio (1752x2336) */
+.stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100dvh;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Foreground wind streaks, diagonal painterly clouds & sunlit motes canvas: ALWAYS click-through */
+.fg-weather-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* Transparent Soap-Bubble Crystal Orb anchored directly over Xiaoxiao's open palm */
+.orb-anchor {
+  position: absolute;
+  left: 77.6%;
+  top: 82.6%;
+  width: 20.5%;
+  aspect-ratio: 1 / 1;
+  transform: translate(-50%, -50%);
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  animation: orbFloat 4.4s ease-in-out infinite;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.orb-anchor:focus-visible .orb-glass-sheen {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9), 0 0 36px rgba(184, 238, 255, 0.95);
+}
+
+/* Soft luminous aura behind sphere (zero dark edge) */
+.orb-halo {
+  position: absolute;
+  inset: -32%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 245, 200, 0.56) 0%,
+    rgba(165, 230, 255, 0.36) 44%,
+    rgba(165, 230, 255, 0) 72%
+  );
+  filter: blur(10px);
+  animation: haloBreath 3.8s ease-in-out infinite;
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.orb-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease, border-color 0.3s ease;
+}
+
+.orb-ring-outer {
+  inset: 0%;
+  border: 1px dashed rgba(255, 244, 204, 0.35);
+  animation: spinSlow 24s linear infinite;
+}
+
+.orb-ring-inner {
+  inset: 12%;
+  border: 1px solid rgba(196, 242, 255, 0.25);
+  transform: rotateX(62deg) rotateZ(20deg);
+  animation: spinReverse 16s linear infinite;
+}
+
+/* True transparent soap-bubble crystal orb PNG — preserves outer sweeping golden rings */
+.orb-img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter:
+    drop-shadow(0 0 12px rgba(200, 242, 255, 0.65))
+    drop-shadow(0 0 6px rgba(255, 224, 140, 0.45));
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
+  pointer-events: none;
+}
+
+/* Ultra-subtle translucent sheen matching real bubble curvature (no dark/hard border) */
+.orb-glass-sheen {
+  position: absolute;
+  inset: 14%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 30% 24%, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0) 42%);
+  pointer-events: none;
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+}
+
+/* Centered artwork logo INSIDE the orb — hidden until hover, blended organically */
+.orb-center-label {
+  position: absolute;
+  inset: -4%;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, rgba(18, 56, 98, 0.28) 0%, rgba(18, 56, 98, 0.1) 52%, rgba(18, 56, 98, 0) 76%);
+  opacity: 0;
+  transform: scale(0.86);
+  transition: opacity 0.28s ease, transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.orb-title-img {
+  width: 78%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  filter:
+    drop-shadow(0 0 8px rgba(255, 224, 140, 0.9))
+    drop-shadow(0 0 14px rgba(120, 214, 255, 0.78));
+  pointer-events: none;
+}
+
+/* Hover & active states */
+.orb-anchor:hover .orb-img {
+  transform: scale(1.08);
+  filter:
+    drop-shadow(0 0 22px rgba(185, 240, 255, 0.95))
+    drop-shadow(0 0 12px rgba(255, 214, 112, 0.85));
+}
+
+.orb-anchor:hover .orb-glass-sheen {
+  transform: scale(1.08);
+  box-shadow:
+    inset 0 0 20px rgba(255, 255, 255, 0.45),
+    0 0 24px rgba(184, 238, 255, 0.55);
+}
+
+.orb-anchor:hover .orb-halo {
+  transform: scale(1.24);
+  opacity: 1;
+}
+
+.orb-anchor:hover .orb-ring-outer {
+  transform: scale(1.14);
+  border-color: rgba(255, 248, 210, 0.95);
+}
+
+.orb-anchor:hover .orb-center-label {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.orb-anchor:active .orb-img,
+.orb-anchor:active .orb-glass-sheen {
+  transform: scale(0.96);
+}
+
+/* Minimal fixed identity badge in upper-left corner */
+.identity-card {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 20;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px;
+  border-radius: 12px;
+  background: rgba(16, 48, 82, 0.34);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.38);
+  box-shadow: 0 10px 28px rgba(10, 34, 62, 0.22);
+  color: #fff;
+  pointer-events: none;
+}
+
+.identity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--cream-gold), var(--crimson-accent));
+  box-shadow: 0 0 10px rgba(255, 224, 130, 0.85);
+}
+
+.identity-name {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+}
+
+.identity-en {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--ice-blue);
+}
+
+.identity-hint {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.86);
+  margin-top: 1px;
+}
+
+/* Portal navigation transition veil */
+.portal-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle at var(--portal-x, 70%) var(--portal-y, 80%),
+    rgba(255, 252, 232, 0.98) 0%,
+    rgba(175, 232, 255, 0.92) 34%,
+    rgba(20, 56, 98, 0.98) 100%
+  );
+  transition: opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.portal-veil.active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+@keyframes orbFloat {
+  0%, 100% { transform: translate(-50%, -50%) translateY(0); }
+  50% { transform: translate(-50%, -50%) translateY(-8px); }
+}
+
+@keyframes haloBreath {
+  0%, 100% { opacity: 0.65; transform: scale(0.95); }
+  50% { opacity: 1; transform: scale(1.1); }
+}
+
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinReverse {
+  from { transform: rotateX(62deg) rotateZ(20deg); }
+  to { transform: rotateX(62deg) rotateZ(-340deg); }
+}

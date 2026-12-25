@@ -1,0 +1,17 @@
+# Local / temporary source assets not needed on GitHub Pages
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Intermediate image-generation source drafts
+assets/cloud_sprites_2x2.jpg
+assets/fg_clouds.png
+assets/fg_clouds_src.jpg
+assets/orb_fupan.jpg
+assets/orb_fupan_v2.jpg
+assets/title_fupan.jpg
+
+# Local preview/progress notes
+progress.md
+Quantitative_Trading/progress.md

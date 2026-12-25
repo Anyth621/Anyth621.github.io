@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小小复盘 · A股量化复盘终端</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Decorative shattered-mirror shards around viewport edges (always click-through) -->
+  <div class="mirror-fx-layer" aria-hidden="true">
+    <img src="./assets/mirror_shards.png" alt="" class="mirror-shards-overlay" draggable="false" />
+  </div>
+
+  <!-- Top WarcraftLogs-style Header -->
+  <header class="wcl-header">
+    <div class="header-left">
+      <div class="brand">
+        <div>
+          <div class="brand-title">小小复盘 <span class="brand-sub">A-SHARE LOGS</span></div>
+          <div class="brand-meta" id="metaTradeDate">最新交易日：--</div>
+        </div>
+      </div>
+      <div class="ticker-bar" id="marketTickers"></div>
+    </div>
+    <div class="header-right">
+      <div class="mainline-strip" id="mainlineStrip"></div>
+      <button class="btn-refresh" id="btnRefresh" title="未开盘时段锁定当日唯一复盘快照，多次刷新结果保持一致">
+        <span class="dot-live"></span>刷新复盘快照
+      </button>
+    </div>
+  </header>
+
+  <!-- Logic Switcher Bar (L1 / L2 ...) -->
+  <section class="logic-bar">
+    <div class="logic-tabs" id="logicTabs"></div>
+    <div class="logic-tagline" id="logicTagline"></div>
+  </section>
+
+  <!-- View Navigation Tabs -->
+  <nav class="view-nav">
+    <button class="nav-tab active" data-view="rankings">个股打分排行</button>
+    <button class="nav-tab" data-view="plans">盘前盘后预案</button>
+    <button class="nav-tab" data-view="backtest">历史回测（近三月）</button>
+    <button class="nav-tab" data-view="logic">逻辑说明书与迭代</button>
+  </nav>
+
+  <!-- Main Workspace -->
+  <main class="main-container">
+    <!-- View 1: Rankings -->
+    <section class="view-panel active" id="view-rankings">
+      <div class="panel-toolbar">
+        <div class="toolbar-title">
+          <span class="accent-bar"></span>
+          <span>筛选标的与实战价位（按推荐程度排序 · 悬停个股名查看日K与四副图）</span>
+        </div>
+        <div class="toolbar-controls">
+          <div class="filter-pills" id="daySwitchPills">
+            <button class="pill active" data-day="today" id="btnDayToday">今日</button>
+            <button class="pill" data-day="prev" id="btnDayPrev">昨日</button>
+          </div>
+          <input type="text" id="searchInput" class="search-input" placeholder="搜索代码 / 名称 / 行业..." />
+          <div class="filter-pills" id="filterPills">
+            <button class="pill active" data-filter="all">全部</button>
+            <button class="pill" data-filter="multi">多逻辑共振</button>
+            <button class="pill" data-filter="starred">自选★</button>
+            <button class="pill" data-filter="epic">≥75 史诗优先</button>
+            <button class="pill" data-filter="limitup">连板 / 首板</button>
+            <button class="pill" data-filter="lhb">龙虎榜活跃</button>
+          </div>
+        </div>
+      </div>
+      <div class="table-frame">
+        <img src="./assets/mirror_corner_gold.png" alt="" class="table-corner tc-tl" aria-hidden="true" draggable="false" />
+        <img src="./assets/mirror_corner_gold.png" alt="" class="table-corner tc-tr" aria-hidden="true" draggable="false" />
+        <img src="./assets/mirror_corner_gold.png" alt="" class="table-corner tc-bl" aria-hidden="true" draggable="false" />
+        <img src="./assets/mirror_corner_gold.png" alt="" class="table-corner tc-br" aria-hidden="true" draggable="false" />
+        <div class="table-wrap" id="rankingTableWrap"></div>
+      </div>
+    </section>
+
+    <!-- View 2: Pre/Post Market Plans -->
+    <section class="view-panel" id="view-plans">
+      <div class="plans-grid" id="plansContainer"></div>
+    </section>
+
+    <!-- View 3: 1-Month Backtest Calendar -->
+    <section class="view-panel" id="view-backtest">
+      <div class="kpi-strip" id="backtestKpis"></div>
+      <div class="backtest-layout">
+        <div class="bt-left-col">
+          <div class="card calendar-card">
+            <div class="card-header">
+              <span>真实账户 T+1 每日收益日历（悬停或点击查看当日买卖与持仓）</span>
+              <div class="filter-pills" id="btRangePills"></div>
+            </div>
+            <div class="calendar-grid" id="calendarGrid"></div>
+          </div>
+          <div class="card equity-card" style="margin-top:16px;">
+            <div class="card-header"><span>累计净值曲线（悬停查看日期、净值与个股收益）</span></div>
+            <div class="equity-wrap">
+              <canvas id="equityCanvas" width="720" height="260"></canvas>
+              <div id="equityTooltip" class="equity-tooltip hidden"></div>
+            </div>
+          </div>
+        </div>
+        <div class="card detail-card">
+          <div class="card-header"><span>当日交易与持仓详细信息</span></div>
+          <div class="calendar-detail" id="calendarDetail" style="margin-top:0;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 4: Logic Docs & Changelog -->
+    <section class="view-panel" id="view-logic">
+      <div class="logic-doc-grid" id="logicDocContainer"></div>
+    </section>
+  </main>
+
+  <!-- Mainline Detail Modal -->
+  <div class="modal-backdrop hidden" id="mainlineModal">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <div class="modal-title" id="mlModalTitle">--</div>
+          <div class="muted" id="mlModalMeta">--</div>
+        </div>
+        <button class="modal-close" id="mlModalClose" title="关闭">✕</button>
+      </div>
+      <div id="mlModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Floating Hover K-Line + 4 Sub-Charts Popover -->
+  <div class="kline-popover hidden" id="klinePopover">
+    <div class="popover-head">
+      <div class="popover-title" id="popoverTitle">--</div>
+      <div class="popover-ohlc" id="popoverOhlc">--</div>
+    </div>
+    <canvas id="klineCanvas" width="620" height="470"></canvas>
+    <div class="popover-foot" id="popoverFoot"></div>
+  </div>
+
+  <!-- Data bundle works offline via file:// and live via HTTP -->
+  <script src="./data/dashboard_data.js"></script>
+  <script src="./charts.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

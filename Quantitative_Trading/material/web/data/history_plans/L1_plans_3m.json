@@ -1,0 +1,2207 @@
+[
+  {
+    "date": "2026-09-22",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高60分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "000100",
+        "name": "TCL科技",
+        "score": 60,
+        "tag": "趋势二波",
+        "sweetSpot": 4.94,
+        "confirmPrice": 5.22,
+        "stopLoss": 4.67
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 5.5,
+        "confirmPrice": 5.9,
+        "stopLoss": 5.24
+      },
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "score": 55,
+        "tag": "趋势二波",
+        "sweetSpot": 22.73,
+        "confirmPrice": 24.57,
+        "stopLoss": 21.71
+      }
+    ]
+  },
+  {
+    "date": "2026-09-23",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 一鸣食品(67分·甜点29.74/确认31.09)，次选 歌尔股份(63分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 67,
+        "tag": "突破确认",
+        "sweetSpot": 29.74,
+        "confirmPrice": 31.09,
+        "stopLoss": 27.34
+      },
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "score": 63,
+        "tag": "回踩做T",
+        "sweetSpot": 23.53,
+        "confirmPrice": 25.61,
+        "stopLoss": 22.42
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 62,
+        "tag": "回踩做T",
+        "sweetSpot": 4.56,
+        "confirmPrice": 5.24,
+        "stopLoss": 4.35
+      }
+    ]
+  },
+  {
+    "date": "2026-09-24",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高60分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 60,
+        "tag": "回踩做T",
+        "sweetSpot": 9.67,
+        "confirmPrice": 10.18,
+        "stopLoss": 9.21
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 26.7,
+        "confirmPrice": 27.67,
+        "stopLoss": 25.5
+      },
+      {
+        "code": "000538",
+        "name": "云南白药",
+        "score": 53,
+        "tag": "趋势二波",
+        "sweetSpot": 50.95,
+        "confirmPrice": 52.8,
+        "stopLoss": 48.66
+      }
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高52分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 52,
+        "tag": "趋势二波",
+        "sweetSpot": 47.65,
+        "confirmPrice": 49.73,
+        "stopLoss": 45.51
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 52,
+        "tag": "趋势二波",
+        "sweetSpot": 26.68,
+        "confirmPrice": 27.65,
+        "stopLoss": 25.48
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 51,
+        "tag": "回踩做T",
+        "sweetSpot": 46.07,
+        "confirmPrice": 49.06,
+        "stopLoss": 43.16
+      }
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(75分·甜点10.23/确认10.69)，次选 伊利股份(58分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 75,
+        "tag": "突破确认",
+        "sweetSpot": 10.23,
+        "confirmPrice": 10.69,
+        "stopLoss": 9.4
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 26.81,
+        "confirmPrice": 27.79,
+        "stopLoss": 25.6
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 54,
+        "tag": "趋势二波",
+        "sweetSpot": 48,
+        "confirmPrice": 49.74,
+        "stopLoss": 45.84
+      }
+    ]
+  },
+  {
+    "date": "2026-09-30",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(81分·甜点11.25/确认11.76)，次选 拓普集团(57分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 81,
+        "tag": "主升加速",
+        "sweetSpot": 11.25,
+        "confirmPrice": 11.76,
+        "stopLoss": 10.34
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 57,
+        "tag": "回踩做T",
+        "sweetSpot": 46.93,
+        "confirmPrice": 49.06,
+        "stopLoss": 43.9
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 54,
+        "tag": "趋势二波",
+        "sweetSpot": 27.02,
+        "confirmPrice": 28,
+        "stopLoss": 25.8
+      }
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(75分·甜点12.38/确认12.94)，次选 恒瑞医药(58分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 75,
+        "tag": "主升加速",
+        "sweetSpot": 12.38,
+        "confirmPrice": 12.94,
+        "stopLoss": 11.38
+      },
+      {
+        "code": "600276",
+        "name": "恒瑞医药",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 46.09,
+        "confirmPrice": 48.52,
+        "stopLoss": 43.89
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 27.08,
+        "confirmPrice": 28.06,
+        "stopLoss": 25.86
+      }
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(68分·甜点13.61/确认14.23)，次选 中国建筑(60分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 68,
+        "tag": "主升加速",
+        "sweetSpot": 13.61,
+        "confirmPrice": 14.23,
+        "stopLoss": 12.51
+      },
+      {
+        "code": "601668",
+        "name": "中国建筑",
+        "score": 60,
+        "tag": "趋势二波",
+        "sweetSpot": 4.35,
+        "confirmPrice": 4.51,
+        "stopLoss": 4.15
+      },
+      {
+        "code": "600276",
+        "name": "恒瑞医药",
+        "score": 54,
+        "tag": "趋势二波",
+        "sweetSpot": 46.38,
+        "confirmPrice": 48.33,
+        "stopLoss": 44.23
+      }
+    ]
+  },
+  {
+    "date": "2026-10-12",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(78分·甜点14.98/确认15.66)，次选 中国联通(57分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 78,
+        "tag": "主升加速",
+        "sweetSpot": 14.98,
+        "confirmPrice": 15.66,
+        "stopLoss": 13.77
+      },
+      {
+        "code": "600050",
+        "name": "中国联通",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 4.27,
+        "confirmPrice": 4.42,
+        "stopLoss": 4.08
+      },
+      {
+        "code": "600690",
+        "name": "海尔智家",
+        "score": 57,
+        "tag": "回踩做T",
+        "sweetSpot": 20.64,
+        "confirmPrice": 22.26,
+        "stopLoss": 19.71
+      }
+    ]
+  },
+  {
+    "date": "2026-10-13",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 赛力斯(81分·甜点50.73/确认53.03)，次选 九阳股份(68分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "score": 81,
+        "tag": "突破确认",
+        "sweetSpot": 50.73,
+        "confirmPrice": 53.03,
+        "stopLoss": 46.63
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 68,
+        "tag": "主升加速",
+        "sweetSpot": 16.47,
+        "confirmPrice": 17.22,
+        "stopLoss": 15.14
+      },
+      {
+        "code": "600050",
+        "name": "中国联通",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 4.31,
+        "confirmPrice": 4.46,
+        "stopLoss": 4.11
+      }
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(68分·甜点16.7/确认18.16)，次选 中远海控(63分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 68,
+        "tag": "趋势二波",
+        "sweetSpot": 16.7,
+        "confirmPrice": 18.16,
+        "stopLoss": 15.95
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 16.93,
+        "confirmPrice": 17.62,
+        "stopLoss": 16.15
+      },
+      {
+        "code": "600050",
+        "name": "中国联通",
+        "score": 61,
+        "tag": "趋势二波",
+        "sweetSpot": 4.34,
+        "confirmPrice": 4.49,
+        "stopLoss": 4.13
+      }
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(67分·甜点16.89/确认18.47)，次选 海康威视(57分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 67,
+        "tag": "回踩做T",
+        "sweetSpot": 16.89,
+        "confirmPrice": 18.47,
+        "stopLoss": 16.1
+      },
+      {
+        "code": "002415",
+        "name": "海康威视",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 33.78,
+        "confirmPrice": 35.01,
+        "stopLoss": 32.11
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 17.12,
+        "confirmPrice": 17.78,
+        "stopLoss": 16.22
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高56分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 56,
+        "tag": "趋势二波",
+        "sweetSpot": 50.2,
+        "confirmPrice": 52.02,
+        "stopLoss": 47.52
+      },
+      {
+        "code": "600030",
+        "name": "中信证券",
+        "score": 54,
+        "tag": "回踩做T",
+        "sweetSpot": 26.02,
+        "confirmPrice": 27.82,
+        "stopLoss": 24.85
+      },
+      {
+        "code": "600276",
+        "name": "恒瑞医药",
+        "score": 54,
+        "tag": "趋势二波",
+        "sweetSpot": 46.23,
+        "confirmPrice": 47.9,
+        "stopLoss": 44.15
+      }
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高65分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 65,
+        "tag": "回踩做T",
+        "sweetSpot": 17.63,
+        "confirmPrice": 18.47,
+        "stopLoss": 16.19
+      },
+      {
+        "code": "000858",
+        "name": "五粮液",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 71.49,
+        "confirmPrice": 74.09,
+        "stopLoss": 68.27
+      },
+      {
+        "code": "000538",
+        "name": "云南白药",
+        "score": 60,
+        "tag": "趋势二波",
+        "sweetSpot": 52.66,
+        "confirmPrice": 54.57,
+        "stopLoss": 50.29
+      }
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高64分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 64,
+        "tag": "回踩做T",
+        "sweetSpot": 17.66,
+        "confirmPrice": 19.67,
+        "stopLoss": 16.87
+      },
+      {
+        "code": "000858",
+        "name": "五粮液",
+        "score": 60,
+        "tag": "趋势二波",
+        "sweetSpot": 72.24,
+        "confirmPrice": 74.86,
+        "stopLoss": 68.99
+      },
+      {
+        "code": "600760",
+        "name": "中航沈飞",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 46.04,
+        "confirmPrice": 48.49,
+        "stopLoss": 43.27
+      }
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(73分·甜点20.35/确认21.28)，次选 中航沈飞(57分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 73,
+        "tag": "突破确认",
+        "sweetSpot": 20.35,
+        "confirmPrice": 21.28,
+        "stopLoss": 18.71
+      },
+      {
+        "code": "600760",
+        "name": "中航沈飞",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 46.5,
+        "confirmPrice": 48.58,
+        "stopLoss": 43.72
+      },
+      {
+        "code": "000858",
+        "name": "五粮液",
+        "score": 57,
+        "tag": "趋势二波",
+        "sweetSpot": 72.27,
+        "confirmPrice": 74.89,
+        "stopLoss": 69.02
+      }
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(73分·甜点22.39/确认23.41)，次选 太极股份(65分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 73,
+        "tag": "主升加速",
+        "sweetSpot": 22.39,
+        "confirmPrice": 23.41,
+        "stopLoss": 20.58
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 65,
+        "tag": "突破确认",
+        "sweetSpot": 14.52,
+        "confirmPrice": 15.18,
+        "stopLoss": 13.35
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "score": 53,
+        "tag": "回踩做T",
+        "sweetSpot": 73.32,
+        "confirmPrice": 87.66,
+        "stopLoss": 70.02
+      }
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高65分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 65,
+        "tag": "回踩做T",
+        "sweetSpot": 14.64,
+        "confirmPrice": 16.22,
+        "stopLoss": 13.95
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "score": 61,
+        "tag": "回踩做T",
+        "sweetSpot": 75.19,
+        "confirmPrice": 87.66,
+        "stopLoss": 71.09
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 58,
+        "tag": "回踩做T",
+        "sweetSpot": 20.52,
+        "confirmPrice": 22.73,
+        "stopLoss": 19.6
+      }
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 歌尔股份(73分·甜点22.88/确认23.92)，次选 韦尔股份(64分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "score": 73,
+        "tag": "突破确认",
+        "sweetSpot": 22.88,
+        "confirmPrice": 23.92,
+        "stopLoss": 21.03
+      },
+      {
+        "code": "603501",
+        "name": "韦尔股份",
+        "score": 64,
+        "tag": "趋势二波",
+        "sweetSpot": 78.5,
+        "confirmPrice": 84.5,
+        "stopLoss": 74.8
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "score": 63,
+        "tag": "回踩做T",
+        "sweetSpot": 76.73,
+        "confirmPrice": 87.66,
+        "stopLoss": 71.36
+      }
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 韦尔股份(66分·甜点80.89/确认87.02)，次选 太极股份(65分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "603501",
+        "name": "韦尔股份",
+        "score": 66,
+        "tag": "趋势二波",
+        "sweetSpot": 80.89,
+        "confirmPrice": 87.02,
+        "stopLoss": 77.03
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 65,
+        "tag": "回踩做T",
+        "sweetSpot": 14.64,
+        "confirmPrice": 16.22,
+        "stopLoss": 13.43
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 61,
+        "tag": "趋势二波",
+        "sweetSpot": 28.37,
+        "confirmPrice": 29.4,
+        "stopLoss": 27.09
+      }
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高61分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 61,
+        "tag": "趋势二波",
+        "sweetSpot": 28.55,
+        "confirmPrice": 29.7,
+        "stopLoss": 27.27
+      },
+      {
+        "code": "600309",
+        "name": "万华化学",
+        "score": 56,
+        "tag": "趋势二波",
+        "sweetSpot": 68.25,
+        "confirmPrice": 72.85,
+        "stopLoss": 65.18
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 53,
+        "tag": "回踩做T",
+        "sweetSpot": 13.79,
+        "confirmPrice": 16.22,
+        "stopLoss": 13.14
+      }
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高56分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 56,
+        "tag": "趋势二波",
+        "sweetSpot": 21.96,
+        "confirmPrice": 23.01,
+        "stopLoss": 20.37
+      },
+      {
+        "code": "600309",
+        "name": "万华化学",
+        "score": 54,
+        "tag": "趋势二波",
+        "sweetSpot": 69.06,
+        "confirmPrice": 72.85,
+        "stopLoss": 65.6
+      },
+      {
+        "code": "601668",
+        "name": "中国建筑",
+        "score": 52,
+        "tag": "趋势二波",
+        "sweetSpot": 4.54,
+        "confirmPrice": 4.71,
+        "stopLoss": 4.34
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 一鸣食品(77分·甜点22.46/确认24.6)，次选 伊利股份(55分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 77,
+        "tag": "突破确认",
+        "sweetSpot": 22.46,
+        "confirmPrice": 24.6,
+        "stopLoss": 21.45
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 55,
+        "tag": "趋势二波",
+        "sweetSpot": 29.11,
+        "confirmPrice": 30.27,
+        "stopLoss": 27.62
+      },
+      {
+        "code": "000333",
+        "name": "美的集团",
+        "score": 55,
+        "tag": "趋势二波",
+        "sweetSpot": 86.78,
+        "confirmPrice": 89.93,
+        "stopLoss": 82.87
+      }
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高64分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 64,
+        "tag": "趋势二波",
+        "sweetSpot": 17.04,
+        "confirmPrice": 18.34,
+        "stopLoss": 16.23
+      },
+      {
+        "code": "000333",
+        "name": "美的集团",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 87.66,
+        "confirmPrice": 91.68,
+        "stopLoss": 83.72
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 61,
+        "tag": "趋势二波",
+        "sweetSpot": 51.16,
+        "confirmPrice": 53.45,
+        "stopLoss": 48.86
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 一鸣食品(77分·甜点22.21/确认25.93)，次选 国光电器(61分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 77,
+        "tag": "回踩做T",
+        "sweetSpot": 22.21,
+        "confirmPrice": 25.93,
+        "stopLoss": 21.21
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 61,
+        "tag": "突破确认",
+        "sweetSpot": 8.56,
+        "confirmPrice": 9.13,
+        "stopLoss": 8.17
+      },
+      {
+        "code": "600050",
+        "name": "中国联通",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 4.41,
+        "confirmPrice": 4.57,
+        "stopLoss": 4.21
+      }
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 中航沈飞(68分·甜点48.67/确认50.88)，次选 中国中免(63分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "600760",
+        "name": "中航沈飞",
+        "score": 68,
+        "tag": "趋势二波",
+        "sweetSpot": 48.67,
+        "confirmPrice": 50.88,
+        "stopLoss": 46.48
+      },
+      {
+        "code": "601888",
+        "name": "中国中免",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 51.86,
+        "confirmPrice": 55.41,
+        "stopLoss": 49.24
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 63,
+        "tag": "主升加速",
+        "sweetSpot": 3.72,
+        "confirmPrice": 3.89,
+        "stopLoss": 3.42
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 闽发铝业(70分·甜点4.1/确认4.28)，次选 北方华创(64分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 70,
+        "tag": "主升加速",
+        "sweetSpot": 4.1,
+        "confirmPrice": 4.28,
+        "stopLoss": 3.77
+      },
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "score": 64,
+        "tag": "突破确认",
+        "sweetSpot": 530.14,
+        "confirmPrice": 554.24,
+        "stopLoss": 497.16
+      },
+      {
+        "code": "603259",
+        "name": "药明康德",
+        "score": 63,
+        "tag": "突破确认",
+        "sweetSpot": 147.32,
+        "confirmPrice": 154.02,
+        "stopLoss": 138.8
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 国光电器(78分·甜点9.8/确认10.25)，次选 利欧股份(76分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 78,
+        "tag": "突破确认",
+        "sweetSpot": 9.8,
+        "confirmPrice": 10.25,
+        "stopLoss": 9.01
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 76,
+        "tag": "突破确认",
+        "sweetSpot": 4.35,
+        "confirmPrice": 4.54,
+        "stopLoss": 3.99
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 69,
+        "tag": "主升加速",
+        "sweetSpot": 4.5,
+        "confirmPrice": 4.71,
+        "stopLoss": 4.14
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(70分·甜点24.16/确认25.8)，次选 闽发铝业(68分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 70,
+        "tag": "趋势二波",
+        "sweetSpot": 24.16,
+        "confirmPrice": 25.8,
+        "stopLoss": 22.84
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 68,
+        "tag": "主升加速",
+        "sweetSpot": 4.96,
+        "confirmPrice": 5.19,
+        "stopLoss": 4.56
+      },
+      {
+        "code": "600031",
+        "name": "三一重工",
+        "score": 56,
+        "tag": "趋势二波",
+        "sweetSpot": 19.1,
+        "confirmPrice": 20.05,
+        "stopLoss": 18
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 国光电器(79分·甜点9.9/确认10.94)，次选 闽发铝业(75分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 79,
+        "tag": "回踩做T",
+        "sweetSpot": 9.9,
+        "confirmPrice": 10.94,
+        "stopLoss": 9.44
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 75,
+        "tag": "主升加速",
+        "sweetSpot": 5.45,
+        "confirmPrice": 5.7,
+        "stopLoss": 5.01
+      },
+      {
+        "code": "002475",
+        "name": "立讯精密",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 49.92,
+        "confirmPrice": 52.43,
+        "stopLoss": 47.2
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 国光电器(80分·甜点11.3/确认11.81)，次选 九阳股份(69分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 80,
+        "tag": "突破确认",
+        "sweetSpot": 11.3,
+        "confirmPrice": 11.81,
+        "stopLoss": 10.38
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 69,
+        "tag": "趋势二波",
+        "sweetSpot": 25.42,
+        "confirmPrice": 27.09,
+        "stopLoss": 23.98
+      },
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "score": 68,
+        "tag": "趋势二波",
+        "sweetSpot": 25.01,
+        "confirmPrice": 26.61,
+        "stopLoss": 23.38
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 拓普集团(72分·甜点48.94/确认52.69)，次选 三花智控(68分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 72,
+        "tag": "趋势二波",
+        "sweetSpot": 48.94,
+        "confirmPrice": 52.69,
+        "stopLoss": 46.64
+      },
+      {
+        "code": "002050",
+        "name": "三花智控",
+        "score": 68,
+        "tag": "趋势二波",
+        "sweetSpot": 35.32,
+        "confirmPrice": 37.37,
+        "stopLoss": 33.48
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 65,
+        "tag": "回踩做T",
+        "sweetSpot": 10.09,
+        "confirmPrice": 11.47,
+        "stopLoss": 9.64
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高65分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 65,
+        "tag": "回踩做T",
+        "sweetSpot": 10.78,
+        "confirmPrice": 11.47,
+        "stopLoss": 9.95
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 56,
+        "tag": "趋势二波",
+        "sweetSpot": 26.44,
+        "confirmPrice": 27.4,
+        "stopLoss": 24.25
+      },
+      {
+        "code": "603259",
+        "name": "药明康德",
+        "score": 55,
+        "tag": "回踩做T",
+        "sweetSpot": 149.14,
+        "confirmPrice": 160.72,
+        "stopLoss": 142.43
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 华东重机(79分·甜点5.48/确认5.73)，次选 格力电器(58分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 79,
+        "tag": "突破确认",
+        "sweetSpot": 5.48,
+        "confirmPrice": 5.73,
+        "stopLoss": 5.04
+      },
+      {
+        "code": "000651",
+        "name": "格力电器",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 39.61,
+        "confirmPrice": 41.08,
+        "stopLoss": 37.83
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 58,
+        "tag": "趋势二波",
+        "sweetSpot": 31.49,
+        "confirmPrice": 32.63,
+        "stopLoss": 30.07
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 华东重机(82分·甜点6.03/确认6.3)，次选 伊利股份(68分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 82,
+        "tag": "主升加速",
+        "sweetSpot": 6.03,
+        "confirmPrice": 6.3,
+        "stopLoss": 5.54
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 68,
+        "tag": "趋势二波",
+        "sweetSpot": 31.71,
+        "confirmPrice": 33.1,
+        "stopLoss": 30.28
+      },
+      {
+        "code": "000651",
+        "name": "格力电器",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 39.82,
+        "confirmPrice": 41.27,
+        "stopLoss": 38.03
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(77分·甜点29.79/确认32.62)，次选 华东重机(69分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 77,
+        "tag": "突破确认",
+        "sweetSpot": 29.79,
+        "confirmPrice": 32.62,
+        "stopLoss": 28.45
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 69,
+        "tag": "主升加速",
+        "sweetSpot": 6.63,
+        "confirmPrice": 6.93,
+        "stopLoss": 6.1
+      },
+      {
+        "code": "000538",
+        "name": "云南白药",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 55.84,
+        "confirmPrice": 57.87,
+        "stopLoss": 53.33
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 鸿博股份(75分·甜点10.19/确认11.08)，次选 证通电子(70分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002229",
+        "name": "鸿博股份",
+        "score": 75,
+        "tag": "趋势二波",
+        "sweetSpot": 10.19,
+        "confirmPrice": 11.08,
+        "stopLoss": 9.73
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 70,
+        "tag": "突破确认",
+        "sweetSpot": 6.05,
+        "confirmPrice": 6.32,
+        "stopLoss": 5.56
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 69,
+        "tag": "主升加速",
+        "sweetSpot": 7.3,
+        "confirmPrice": 7.63,
+        "stopLoss": 6.71
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(79分·甜点29.49/确认32.3)，次选 海尔智家(63分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 79,
+        "tag": "突破确认",
+        "sweetSpot": 29.49,
+        "confirmPrice": 32.3,
+        "stopLoss": 28.16
+      },
+      {
+        "code": "600690",
+        "name": "海尔智家",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 22.47,
+        "confirmPrice": 23.8,
+        "stopLoss": 21.21
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 59,
+        "tag": "回踩做T",
+        "sweetSpot": 53.35,
+        "confirmPrice": 60.8,
+        "stopLoss": 50.95
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "logicId": "L1",
+    "regime": "防守/逆回购",
+    "summary": "无明确主线核心(最高63分)，按拔神纪律严控杂毛，优先持股做T或空仓逆回购防守。",
+    "topRanked": [
+      {
+        "code": "601668",
+        "name": "中国建筑",
+        "score": 63,
+        "tag": "趋势二波",
+        "sweetSpot": 4.71,
+        "confirmPrice": 4.88,
+        "stopLoss": 4.5
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 62,
+        "tag": "突破确认",
+        "sweetSpot": 7.19,
+        "confirmPrice": 7.51,
+        "stopLoss": 6.64
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 60,
+        "tag": "趋势二波",
+        "sweetSpot": 51.56,
+        "confirmPrice": 53.46,
+        "stopLoss": 48.85
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 拓普集团(77分·甜点52.39/确认54.77)，次选 九阳股份(76分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 77,
+        "tag": "突破确认",
+        "sweetSpot": 52.39,
+        "confirmPrice": 54.77,
+        "stopLoss": 48.49
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 76,
+        "tag": "突破确认",
+        "sweetSpot": 31.54,
+        "confirmPrice": 32.98,
+        "stopLoss": 28.99
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 75,
+        "tag": "突破确认",
+        "sweetSpot": 8.06,
+        "confirmPrice": 8.42,
+        "stopLoss": 7.41
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 九阳股份(84分·甜点34.7/确认36.28)，次选 华东重机(62分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 84,
+        "tag": "主升加速",
+        "sweetSpot": 34.7,
+        "confirmPrice": 36.28,
+        "stopLoss": 31.9
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 62,
+        "tag": "主升加速",
+        "sweetSpot": 8.86,
+        "confirmPrice": 9.26,
+        "stopLoss": 8.14
+      },
+      {
+        "code": "601318",
+        "name": "中国平安",
+        "score": 54,
+        "tag": "趋势二波",
+        "sweetSpot": 54.44,
+        "confirmPrice": 56.42,
+        "stopLoss": 51.99
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 荣联科技(83分·甜点8.45/确认8.84)，次选 九阳股份(82分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 83,
+        "tag": "突破确认",
+        "sweetSpot": 8.45,
+        "confirmPrice": 8.84,
+        "stopLoss": 7.77
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 82,
+        "tag": "主升加速",
+        "sweetSpot": 38.17,
+        "confirmPrice": 39.91,
+        "stopLoss": 35.09
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 68,
+        "tag": "突破确认",
+        "sweetSpot": 6.35,
+        "confirmPrice": 6.63,
+        "stopLoss": 5.83
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 证通电子(75分·甜点6.98/确认7.3)，次选 九阳股份(65分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 75,
+        "tag": "主升加速",
+        "sweetSpot": 6.98,
+        "confirmPrice": 7.3,
+        "stopLoss": 6.42
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 65,
+        "tag": "趋势二波",
+        "sweetSpot": 40.01,
+        "confirmPrice": 43.07,
+        "stopLoss": 38.13
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 65,
+        "tag": "回踩做T",
+        "sweetSpot": 8.07,
+        "confirmPrice": 8.91,
+        "stopLoss": 7.58
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 荣联科技(83分·甜点9.07/确认9.48)，次选 证通电子(74分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 83,
+        "tag": "突破确认",
+        "sweetSpot": 9.07,
+        "confirmPrice": 9.48,
+        "stopLoss": 8.34
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 74,
+        "tag": "主升加速",
+        "sweetSpot": 7.68,
+        "confirmPrice": 8.03,
+        "stopLoss": 7.06
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 67,
+        "tag": "回踩做T",
+        "sweetSpot": 40.25,
+        "confirmPrice": 45.77,
+        "stopLoss": 38.36
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 证通电子(74分·甜点8.45/确认8.84)，次选 长电科技(72分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 74,
+        "tag": "主升加速",
+        "sweetSpot": 8.45,
+        "confirmPrice": 8.84,
+        "stopLoss": 7.77
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 72,
+        "tag": "主升加速",
+        "sweetSpot": 57.26,
+        "confirmPrice": 59.86,
+        "stopLoss": 52.63
+      },
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "score": 72,
+        "tag": "主升加速",
+        "sweetSpot": 574.32,
+        "confirmPrice": 600.42,
+        "stopLoss": 534.7
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 中国稀土(73分·甜点43.06/确认45.01)，次选 荣联科技(71分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "000831",
+        "name": "中国稀土",
+        "score": 73,
+        "tag": "突破确认",
+        "sweetSpot": 43.06,
+        "confirmPrice": 45.01,
+        "stopLoss": 39.58
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 71,
+        "tag": "回踩做T",
+        "sweetSpot": 9.94,
+        "confirmPrice": 11.15,
+        "stopLoss": 9.47
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 69,
+        "tag": "主升加速",
+        "sweetSpot": 9.3,
+        "confirmPrice": 9.72,
+        "stopLoss": 8.54
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 长电科技(71分·甜点59.52/确认64.06)，次选 中科曙光(69分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 71,
+        "tag": "趋势二波",
+        "sweetSpot": 59.52,
+        "confirmPrice": 64.06,
+        "stopLoss": 56.71
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "score": 69,
+        "tag": "趋势二波",
+        "sweetSpot": 78.74,
+        "confirmPrice": 84.76,
+        "stopLoss": 75.03
+      },
+      {
+        "code": "600611",
+        "name": "大众交通",
+        "score": 67,
+        "tag": "突破确认",
+        "sweetSpot": 4.17,
+        "confirmPrice": 4.36,
+        "stopLoss": 3.83
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 利欧股份(79分·甜点4.36/确认4.55)，次选 荣联科技(75分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 79,
+        "tag": "突破确认",
+        "sweetSpot": 4.36,
+        "confirmPrice": 4.55,
+        "stopLoss": 4
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 75,
+        "tag": "主升加速",
+        "sweetSpot": 12.47,
+        "confirmPrice": 13.04,
+        "stopLoss": 11.47
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 74,
+        "tag": "突破确认",
+        "sweetSpot": 15.22,
+        "confirmPrice": 15.91,
+        "stopLoss": 13.99
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 中国长城(87分·甜点14.03/确认14.67)，次选 电科网安(78分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "score": 87,
+        "tag": "突破确认",
+        "sweetSpot": 14.03,
+        "confirmPrice": 14.67,
+        "stopLoss": 12.89
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 78,
+        "tag": "主升加速",
+        "sweetSpot": 16.74,
+        "confirmPrice": 17.5,
+        "stopLoss": 15.39
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 71,
+        "tag": "趋势二波",
+        "sweetSpot": 4.38,
+        "confirmPrice": 4.72,
+        "stopLoss": 4.18
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 电科网安(76分·甜点18.41/确认19.25)，次选 东信和平(75分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 76,
+        "tag": "主升加速",
+        "sweetSpot": 18.41,
+        "confirmPrice": 19.25,
+        "stopLoss": 16.93
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 75,
+        "tag": "趋势二波",
+        "sweetSpot": 13.53,
+        "confirmPrice": 14.57,
+        "stopLoss": 12.89
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 70,
+        "tag": "趋势二波",
+        "sweetSpot": 10.29,
+        "confirmPrice": 11.19,
+        "stopLoss": 9.83
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 利欧股份(82分·甜点4.59/确认4.8)，次选 上海贝岭(80分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 82,
+        "tag": "突破确认",
+        "sweetSpot": 4.59,
+        "confirmPrice": 4.8,
+        "stopLoss": 4.22
+      },
+      {
+        "code": "600171",
+        "name": "上海贝岭",
+        "score": 80,
+        "tag": "趋势二波",
+        "sweetSpot": 21.57,
+        "confirmPrice": 23.6,
+        "stopLoss": 20.6
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 79,
+        "tag": "主升加速",
+        "sweetSpot": 20.26,
+        "confirmPrice": 21.18,
+        "stopLoss": 18.62
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 电科网安(82分·甜点22.28/确认23.3)，次选 中国长城(82分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 82,
+        "tag": "主升加速",
+        "sweetSpot": 22.28,
+        "confirmPrice": 23.3,
+        "stopLoss": 20.48
+      },
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "score": 82,
+        "tag": "突破确认",
+        "sweetSpot": 14.46,
+        "confirmPrice": 15.12,
+        "stopLoss": 13.3
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 78,
+        "tag": "突破确认",
+        "sweetSpot": 14.22,
+        "confirmPrice": 14.86,
+        "stopLoss": 13.07
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 东信和平(84分·甜点15.64/确认16.35)，次选 华东重机(79分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 84,
+        "tag": "主升加速",
+        "sweetSpot": 15.64,
+        "confirmPrice": 16.35,
+        "stopLoss": 14.38
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 79,
+        "tag": "突破确认",
+        "sweetSpot": 9.26,
+        "confirmPrice": 9.68,
+        "stopLoss": 8.51
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 75,
+        "tag": "突破确认",
+        "sweetSpot": 21.33,
+        "confirmPrice": 22.3,
+        "stopLoss": 19.61
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 一鸣食品(78分·甜点23.47/确认24.54)，次选 东信和平(76分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 78,
+        "tag": "主升加速",
+        "sweetSpot": 23.47,
+        "confirmPrice": 24.54,
+        "stopLoss": 21.58
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 76,
+        "tag": "主升加速",
+        "sweetSpot": 17.21,
+        "confirmPrice": 17.99,
+        "stopLoss": 15.82
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 73,
+        "tag": "回踩做T",
+        "sweetSpot": 9.31,
+        "confirmPrice": 10.34,
+        "stopLoss": 8.87
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 一鸣食品(77分·甜点25.82/确认26.99)，次选 东信和平(71分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 77,
+        "tag": "主升加速",
+        "sweetSpot": 25.82,
+        "confirmPrice": 26.99,
+        "stopLoss": 23.73
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 71,
+        "tag": "趋势二波",
+        "sweetSpot": 16.63,
+        "confirmPrice": 18,
+        "stopLoss": 15.84
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 68,
+        "tag": "趋势二波",
+        "sweetSpot": 24.57,
+        "confirmPrice": 26.45,
+        "stopLoss": 23.41
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 上海贝岭(82分·甜点25.28/确认26.43)，次选 赛力斯(78分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "600171",
+        "name": "上海贝岭",
+        "score": 82,
+        "tag": "突破确认",
+        "sweetSpot": 25.28,
+        "confirmPrice": 26.43,
+        "stopLoss": 23.24
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "score": 78,
+        "tag": "突破确认",
+        "sweetSpot": 44.93,
+        "confirmPrice": 46.97,
+        "stopLoss": 41.3
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 60,
+        "tag": "回踩做T",
+        "sweetSpot": 9.66,
+        "confirmPrice": 10.55,
+        "stopLoss": 9.21
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 国光电器(71分·甜点11.02/确认11.52)，次选 东信和平(63分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 71,
+        "tag": "突破确认",
+        "sweetSpot": 11.02,
+        "confirmPrice": 11.52,
+        "stopLoss": 10.13
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 63,
+        "tag": "回踩做T",
+        "sweetSpot": 15.79,
+        "confirmPrice": 18,
+        "stopLoss": 14.71
+      },
+      {
+        "code": "002050",
+        "name": "三花智控",
+        "score": 60,
+        "tag": "趋势二波",
+        "sweetSpot": 34.61,
+        "confirmPrice": 37.06,
+        "stopLoss": 32.75
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 国光电器(78分·甜点12.12/确认12.67)，次选 太极股份(67分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 78,
+        "tag": "主升加速",
+        "sweetSpot": 12.12,
+        "confirmPrice": 12.67,
+        "stopLoss": 11.14
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 67,
+        "tag": "突破确认",
+        "sweetSpot": 12.89,
+        "confirmPrice": 13.48,
+        "stopLoss": 12.03
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 65,
+        "tag": "突破确认",
+        "sweetSpot": 25.76,
+        "confirmPrice": 26.93,
+        "stopLoss": 23.68
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 东信和平(87分·甜点17.44/确认19.11)，次选 太极股份(80分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 87,
+        "tag": "突破确认",
+        "sweetSpot": 17.44,
+        "confirmPrice": 19.11,
+        "stopLoss": 16.66
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 80,
+        "tag": "主升加速",
+        "sweetSpot": 14.18,
+        "confirmPrice": 14.82,
+        "stopLoss": 13.03
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 77,
+        "tag": "主升加速",
+        "sweetSpot": 13.33,
+        "confirmPrice": 13.93,
+        "stopLoss": 12.25
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 峨眉山Ａ(99分·甜点16.76/确认17.04)，次选 海洋王(99分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "000888",
+        "name": "峨眉山Ａ",
+        "score": 99,
+        "tag": "主升加速",
+        "sweetSpot": 16.76,
+        "confirmPrice": 17.04,
+        "stopLoss": 15.39
+      },
+      {
+        "code": "002724",
+        "name": "海洋王",
+        "score": 99,
+        "tag": "主升加速",
+        "sweetSpot": 12.98,
+        "confirmPrice": 13.2,
+        "stopLoss": 11.92
+      },
+      {
+        "code": "300473",
+        "name": "德尔股份",
+        "score": 97,
+        "tag": "突破确认",
+        "sweetSpot": 60.97,
+        "confirmPrice": 61.99,
+        "stopLoss": 56
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 融发核电(99分·甜点5.57/确认5.66)，次选 一鸣食品(99分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002366",
+        "name": "融发核电",
+        "score": 99,
+        "tag": "突破确认",
+        "sweetSpot": 5.57,
+        "confirmPrice": 5.66,
+        "stopLoss": 5.11
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 99,
+        "tag": "突破确认",
+        "sweetSpot": 27.49,
+        "confirmPrice": 27.94,
+        "stopLoss": 25.25
+      },
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "score": 96,
+        "tag": "主升加速",
+        "sweetSpot": 6.17,
+        "confirmPrice": 6.27,
+        "stopLoss": 5.67
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 奥普光电(95分·甜点50.07/确认50.9)，次选 东方嘉盛(95分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002338",
+        "name": "奥普光电",
+        "score": 95,
+        "tag": "主升加速",
+        "sweetSpot": 50.07,
+        "confirmPrice": 50.9,
+        "stopLoss": 45.98
+      },
+      {
+        "code": "002889",
+        "name": "东方嘉盛",
+        "score": 95,
+        "tag": "突破确认",
+        "sweetSpot": 16.71,
+        "confirmPrice": 16.98,
+        "stopLoss": 15.34
+      },
+      {
+        "code": "603696",
+        "name": "安记食品",
+        "score": 94,
+        "tag": "主升加速",
+        "sweetSpot": 15.41,
+        "confirmPrice": 15.67,
+        "stopLoss": 14.16
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "logicId": "L1",
+    "regime": "主线进攻",
+    "summary": "主线聚焦：首选 东信和平(94分·甜点20.67/确认21.61)，次选 恒宝股份(84分)；不碰轮动杂毛。",
+    "topRanked": [
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 94,
+        "tag": "主升加速",
+        "sweetSpot": 20.67,
+        "confirmPrice": 21.61,
+        "stopLoss": 19
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "score": 84,
+        "tag": "主升加速",
+        "sweetSpot": 12.09,
+        "confirmPrice": 12.64,
+        "stopLoss": 11.11
+      },
+      {
+        "code": "603221",
+        "name": "爱丽家居",
+        "score": 82,
+        "tag": "主升加速",
+        "sweetSpot": 16.89,
+        "confirmPrice": 17.66,
+        "stopLoss": 15.52
+      }
+    ]
+  }
+]

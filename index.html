@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>小小 · Xiaoxiao</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fullscreen cover stage: follows mouse when viewport crops top/bottom or left/right -->
+  <main class="viewport" id="viewport">
+    <section class="stage" id="stage" aria-label="小小个人主页主视觉">
+      <img
+        src="assets/bg_sky.jpg"
+        alt="小小倒悬于晴空与彩虹之间，向观者张开手掌"
+        class="hero-img"
+        draggable="false"
+      />
+
+      <!-- Interactive Transparent Crystal Orb locked onto Xiaoxiao's open palm -->
+      <button
+        type="button"
+        class="orb-anchor"
+        id="fupanOrb"
+        data-href="./Quantitative_Trading/material/web/index.html"
+        aria-label="进入小小复盘"
+      >
+        <span class="orb-halo" aria-hidden="true"></span>
+        <span class="orb-ring orb-ring-outer" aria-hidden="true"></span>
+        <span class="orb-ring orb-ring-inner" aria-hidden="true"></span>
+        <img
+          src="assets/orb_fupan.png"
+          alt="小小复盘透明星象球体"
+          class="orb-img"
+          draggable="false"
+        />
+        <span class="orb-glass-sheen" aria-hidden="true"></span>
+        <span class="orb-center-label" aria-hidden="true">
+          <img src="assets/title_fupan.png" alt="小小复盘" class="orb-title-img" draggable="false" />
+        </span>
+      </button>
+    </section>
+
+    <!-- Foreground strong wind streaks, diagonal wispy clouds & sunlit motes (never blocks clicks) -->
+    <canvas id="fgWeatherCanvas" class="fg-weather-canvas" aria-hidden="true"></canvas>
+  </main>
+
+  <!-- Transition veil on navigation -->
+  <div class="portal-veil" id="portalVeil" aria-hidden="true"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

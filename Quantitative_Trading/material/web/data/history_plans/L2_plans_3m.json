@@ -1,0 +1,2207 @@
+[
+  {
+    "date": "2026-09-22",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(84分·甜点4.09/止损3.91)、中远海控(80分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 84,
+        "tag": "主板波段",
+        "sweetSpot": 4.09,
+        "confirmPrice": 4.43,
+        "stopLoss": 3.91
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 80,
+        "tag": "主板波段",
+        "sweetSpot": 16.45,
+        "confirmPrice": 17.45,
+        "stopLoss": 15.71
+      },
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "score": 75,
+        "tag": "主板波段",
+        "sweetSpot": 14.38,
+        "confirmPrice": 15.26,
+        "stopLoss": 13.73
+      }
+    ]
+  },
+  {
+    "date": "2026-09-23",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 一鸣食品(84分·甜点29.59/止损27.34)、国光电器(78分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 84,
+        "tag": "一进二预演",
+        "sweetSpot": 29.59,
+        "confirmPrice": 31,
+        "stopLoss": 27.34
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 78,
+        "tag": "主板波段",
+        "sweetSpot": 9.19,
+        "confirmPrice": 10,
+        "stopLoss": 8.78
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 69,
+        "tag": "主板波段",
+        "sweetSpot": 4.57,
+        "confirmPrice": 5.22,
+        "stopLoss": 4.36
+      }
+    ]
+  },
+  {
+    "date": "2026-09-24",
+    "logicId": "L2",
+    "regime": "模式C安全波段",
+    "summary": "无主线切模式C安全波段：优选EXPMA(MA1/2/3顺上距MA4有空间) 一鸣食品(64分)，做到站上MA4失败为止。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 64,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 26.68,
+        "confirmPrice": 34.74,
+        "stopLoss": 25.48
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 62,
+        "tag": "主板波段",
+        "sweetSpot": 46.74,
+        "confirmPrice": 49.58,
+        "stopLoss": 44.64
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 55,
+        "tag": "主板波段",
+        "sweetSpot": 9.61,
+        "confirmPrice": 10.15,
+        "stopLoss": 8.94
+      }
+    ]
+  },
+  {
+    "date": "2026-09-28",
+    "logicId": "L2",
+    "regime": "模式C安全波段",
+    "summary": "无主线切模式C安全波段：优选EXPMA(MA1/2/3顺上距MA4有空间) 中国神华(65分)，做到站上MA4失败为止。",
+    "topRanked": [
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 65,
+        "tag": "主板波段",
+        "sweetSpot": 47.55,
+        "confirmPrice": 49.58,
+        "stopLoss": 45.41
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 55,
+        "tag": "主板波段",
+        "sweetSpot": 26.63,
+        "confirmPrice": 27.65,
+        "stopLoss": 25.43
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 54,
+        "tag": "主板波段",
+        "sweetSpot": 45.85,
+        "confirmPrice": 48.92,
+        "stopLoss": 43.79
+      }
+    ]
+  },
+  {
+    "date": "2026-09-29",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(85分·甜点10.18/止损9.4)、中远海控(63分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 85,
+        "tag": "一进二预演",
+        "sweetSpot": 10.18,
+        "confirmPrice": 10.66,
+        "stopLoss": 9.4
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 63,
+        "tag": "主板波段",
+        "sweetSpot": 16.3,
+        "confirmPrice": 17.26,
+        "stopLoss": 15.57
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 56,
+        "tag": "主板波段",
+        "sweetSpot": 47.91,
+        "confirmPrice": 49.74,
+        "stopLoss": 45.75
+      }
+    ]
+  },
+  {
+    "date": "2026-09-30",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(88分·甜点11.19/止损10.34)、电科网安(64分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 88,
+        "tag": "一进二主升",
+        "sweetSpot": 11.19,
+        "confirmPrice": 11.72,
+        "stopLoss": 10.34
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 64,
+        "tag": "主板波段",
+        "sweetSpot": 14.93,
+        "confirmPrice": 15.5,
+        "stopLoss": 14.19
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "score": 61,
+        "tag": "主板波段",
+        "sweetSpot": 46.34,
+        "confirmPrice": 51.37,
+        "stopLoss": 44.25
+      }
+    ]
+  },
+  {
+    "date": "2026-10-08",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(87分·甜点12.31/止损11.38)、药明康德(59分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 87,
+        "tag": "连板核心趋势",
+        "sweetSpot": 12.31,
+        "confirmPrice": 12.9,
+        "stopLoss": 11.38
+      },
+      {
+        "code": "603259",
+        "name": "药明康德",
+        "score": 59,
+        "tag": "主板波段",
+        "sweetSpot": 164.93,
+        "confirmPrice": 172.03,
+        "stopLoss": 156.56
+      },
+      {
+        "code": "603501",
+        "name": "韦尔股份",
+        "score": 59,
+        "tag": "主板波段",
+        "sweetSpot": 81.39,
+        "confirmPrice": 84.51,
+        "stopLoss": 77.73
+      }
+    ]
+  },
+  {
+    "date": "2026-10-09",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(80分·甜点13.54/止损12.51)、中远海控(70分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 13.54,
+        "confirmPrice": 14.19,
+        "stopLoss": 12.51
+      },
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 70,
+        "tag": "主板波段",
+        "sweetSpot": 16.43,
+        "confirmPrice": 17.06,
+        "stopLoss": 15.69
+      },
+      {
+        "code": "002415",
+        "name": "海康威视",
+        "score": 54,
+        "tag": "主板波段",
+        "sweetSpot": 32.67,
+        "confirmPrice": 35.85,
+        "stopLoss": 31.2
+      }
+    ]
+  },
+  {
+    "date": "2026-10-12",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(84分·甜点14.9/止损13.77)、电科网安(79分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 84,
+        "tag": "连板核心趋势",
+        "sweetSpot": 14.9,
+        "confirmPrice": 15.61,
+        "stopLoss": 13.77
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 79,
+        "tag": "主板波段",
+        "sweetSpot": 15,
+        "confirmPrice": 15.72,
+        "stopLoss": 14.27
+      },
+      {
+        "code": "000538",
+        "name": "云南白药",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 50.89,
+        "confirmPrice": 52.84,
+        "stopLoss": 48.6
+      }
+    ]
+  },
+  {
+    "date": "2026-10-13",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(87分·甜点16.39/止损15.14)、赛力斯(84分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 87,
+        "tag": "连板核心趋势",
+        "sweetSpot": 16.39,
+        "confirmPrice": 17.17,
+        "stopLoss": 15.14
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "score": 84,
+        "tag": "一进二预演",
+        "sweetSpot": 50.47,
+        "confirmPrice": 52.88,
+        "stopLoss": 46.79
+      },
+      {
+        "code": "600031",
+        "name": "三一重工",
+        "score": 66,
+        "tag": "主板波段",
+        "sweetSpot": 17.34,
+        "confirmPrice": 20.5,
+        "stopLoss": 16.56
+      }
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(89分·甜点16.7/止损15.95)、赛力斯(88分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 89,
+        "tag": "准地天反包",
+        "sweetSpot": 16.7,
+        "confirmPrice": 18.16,
+        "stopLoss": 15.95
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "score": 88,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 49.45,
+        "confirmPrice": 54.11,
+        "stopLoss": 47.22
+      },
+      {
+        "code": "600893",
+        "name": "航发动力",
+        "score": 69,
+        "tag": "主板波段",
+        "sweetSpot": 38.47,
+        "confirmPrice": 42.52,
+        "stopLoss": 36.74
+      }
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(78分·甜点16.89/止损16.1)、伊利股份(61分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 78,
+        "tag": "吸筹反包",
+        "sweetSpot": 16.89,
+        "confirmPrice": 18.42,
+        "stopLoss": 16.1
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 61,
+        "tag": "主板波段",
+        "sweetSpot": 27.85,
+        "confirmPrice": 28.92,
+        "stopLoss": 26.47
+      },
+      {
+        "code": "600760",
+        "name": "中航沈飞",
+        "score": 58,
+        "tag": "主板波段",
+        "sweetSpot": 44.48,
+        "confirmPrice": 49.65,
+        "stopLoss": 42.48
+      }
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "logicId": "L2",
+    "regime": "模式C安全波段",
+    "summary": "无主线切模式C安全波段：优选EXPMA(MA1/2/3顺上距MA4有空间) 北方华创(61分)，做到站上MA4失败为止。",
+    "topRanked": [
+      {
+        "code": "002371",
+        "name": "北方华创",
+        "score": 61,
+        "tag": "主板波段",
+        "sweetSpot": 603.64,
+        "confirmPrice": 695.79,
+        "stopLoss": 576.48
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 61,
+        "tag": "主板波段",
+        "sweetSpot": 27.82,
+        "confirmPrice": 28.89,
+        "stopLoss": 26.56
+      },
+      {
+        "code": "000538",
+        "name": "云南白药",
+        "score": 54,
+        "tag": "主板波段",
+        "sweetSpot": 52.37,
+        "confirmPrice": 54.38,
+        "stopLoss": 50.01
+      }
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 航发动力(78分·甜点39.06/止损37.3)、中航沈飞(67分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "600893",
+        "name": "航发动力",
+        "score": 78,
+        "tag": "主板波段",
+        "sweetSpot": 39.06,
+        "confirmPrice": 42.08,
+        "stopLoss": 37.3
+      },
+      {
+        "code": "600760",
+        "name": "中航沈飞",
+        "score": 67,
+        "tag": "主板波段",
+        "sweetSpot": 45.08,
+        "confirmPrice": 49,
+        "stopLoss": 43.05
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 57,
+        "tag": "主板波段",
+        "sweetSpot": 27.92,
+        "confirmPrice": 28.99,
+        "stopLoss": 26.64
+      }
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(80分·甜点17.66/止损16.87)、太极股份(75分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 80,
+        "tag": "准地天反包",
+        "sweetSpot": 17.66,
+        "confirmPrice": 19.61,
+        "stopLoss": 16.87
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 75,
+        "tag": "一进二预演",
+        "sweetSpot": 12.56,
+        "confirmPrice": 13.16,
+        "stopLoss": 11.99
+      },
+      {
+        "code": "603019",
+        "name": "中科曙光",
+        "score": 69,
+        "tag": "主板波段",
+        "sweetSpot": 72.3,
+        "confirmPrice": 87.39,
+        "stopLoss": 69.05
+      }
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 太极股份(86分·甜点12.61/止损12.04)、九阳股份(83分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 86,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 12.61,
+        "confirmPrice": 13.91,
+        "stopLoss": 12.04
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 83,
+        "tag": "一进二预演",
+        "sweetSpot": 20.25,
+        "confirmPrice": 21.22,
+        "stopLoss": 18.71
+      },
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "score": 69,
+        "tag": "主板波段",
+        "sweetSpot": 20.84,
+        "confirmPrice": 25.53,
+        "stopLoss": 19.9
+      }
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(91分·甜点22.28/止损20.58)、太极股份(83分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 91,
+        "tag": "一进二主升",
+        "sweetSpot": 22.28,
+        "confirmPrice": 23.34,
+        "stopLoss": 20.58
+      },
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 83,
+        "tag": "吸筹反包",
+        "sweetSpot": 14.45,
+        "confirmPrice": 15.14,
+        "stopLoss": 13.35
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 58,
+        "tag": "主板波段",
+        "sweetSpot": 8.76,
+        "confirmPrice": 9.65,
+        "stopLoss": 8.37
+      }
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 太极股份(89分·甜点14.49/止损13.84)、长电科技(56分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 89,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 14.49,
+        "confirmPrice": 16.17,
+        "stopLoss": 13.84
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 56,
+        "tag": "主板波段",
+        "sweetSpot": 58.34,
+        "confirmPrice": 74.65,
+        "stopLoss": 55.71
+      },
+      {
+        "code": "601012",
+        "name": "隆基绿能",
+        "score": 55,
+        "tag": "主板波段",
+        "sweetSpot": 11.05,
+        "confirmPrice": 11.58,
+        "stopLoss": 10.55
+      }
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 国光电器(93分·甜点8.79/止损8.39)、电科网安(80分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 93,
+        "tag": "准地天反包",
+        "sweetSpot": 8.79,
+        "confirmPrice": 9.65,
+        "stopLoss": 8.39
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 80,
+        "tag": "主板波段",
+        "sweetSpot": 14.9,
+        "confirmPrice": 15.62,
+        "stopLoss": 14.23
+      },
+      {
+        "code": "002241",
+        "name": "歌尔股份",
+        "score": 74,
+        "tag": "一进二预演",
+        "sweetSpot": 22.76,
+        "confirmPrice": 23.85,
+        "stopLoss": 21.17
+      }
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 海康威视(79分·甜点33.9/止损32.37)、闽发铝业(75分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002415",
+        "name": "海康威视",
+        "score": 79,
+        "tag": "主板波段",
+        "sweetSpot": 33.9,
+        "confirmPrice": 35.97,
+        "stopLoss": 32.37
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 75,
+        "tag": "一进二预演",
+        "sweetSpot": 3.55,
+        "confirmPrice": 3.72,
+        "stopLoss": 3.39
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 28.31,
+        "confirmPrice": 29.4,
+        "stopLoss": 26.96
+      }
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 一鸣食品(71分·甜点21.48/止损20.51)、闽发铝业(66分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 71,
+        "tag": "主板波段",
+        "sweetSpot": 21.48,
+        "confirmPrice": 31.54,
+        "stopLoss": 20.51
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 66,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 3.44,
+        "confirmPrice": 4.27,
+        "stopLoss": 3.29
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 63,
+        "tag": "主板波段",
+        "sweetSpot": 28.55,
+        "confirmPrice": 29.7,
+        "stopLoss": 27.08
+      }
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "logicId": "L2",
+    "regime": "模式C安全波段",
+    "summary": "无主线切模式C安全波段：优选EXPMA(MA1/2/3顺上距MA4有空间) 拓普集团(67分)，做到站上MA4失败为止。",
+    "topRanked": [
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 67,
+        "tag": "主板波段",
+        "sweetSpot": 44.71,
+        "confirmPrice": 47.94,
+        "stopLoss": 42.36
+      },
+      {
+        "code": "603986",
+        "name": "兆易创新",
+        "score": 65,
+        "tag": "主板波段",
+        "sweetSpot": 283.78,
+        "confirmPrice": 408.88,
+        "stopLoss": 271.01
+      },
+      {
+        "code": "002050",
+        "name": "三花智控",
+        "score": 65,
+        "tag": "主板波段",
+        "sweetSpot": 34.64,
+        "confirmPrice": 37.04,
+        "stopLoss": 33.08
+      }
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 一鸣食品(84分·甜点22.46/止损21.45)、中国神华(79分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 84,
+        "tag": "准地天反包",
+        "sweetSpot": 22.46,
+        "confirmPrice": 24.53,
+        "stopLoss": 21.45
+      },
+      {
+        "code": "601088",
+        "name": "中国神华",
+        "score": 79,
+        "tag": "主板波段",
+        "sweetSpot": 50.68,
+        "confirmPrice": 53.07,
+        "stopLoss": 48.34
+      },
+      {
+        "code": "600050",
+        "name": "中国联通",
+        "score": 62,
+        "tag": "主板波段",
+        "sweetSpot": 4.36,
+        "confirmPrice": 4.52,
+        "stopLoss": 4.16
+      }
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 中远海控(71分·甜点17.04/止损16.24)、云南白药(68分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "601919",
+        "name": "中远海控",
+        "score": 71,
+        "tag": "主板波段",
+        "sweetSpot": 17.04,
+        "confirmPrice": 18.34,
+        "stopLoss": 16.24
+      },
+      {
+        "code": "000538",
+        "name": "云南白药",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 53.17,
+        "confirmPrice": 55.21,
+        "stopLoss": 50.78
+      },
+      {
+        "code": "000858",
+        "name": "五粮液",
+        "score": 63,
+        "tag": "主板波段",
+        "sweetSpot": 73.95,
+        "confirmPrice": 76.79,
+        "stopLoss": 70.62
+      }
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(72分·甜点3.37/止损3.22)、国光电器(71分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 72,
+        "tag": "一进二预演",
+        "sweetSpot": 3.37,
+        "confirmPrice": 3.53,
+        "stopLoss": 3.22
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 71,
+        "tag": "准地天反包",
+        "sweetSpot": 8.55,
+        "confirmPrice": 9.1,
+        "stopLoss": 8.17
+      },
+      {
+        "code": "601888",
+        "name": "中国中免",
+        "score": 70,
+        "tag": "主板波段",
+        "sweetSpot": 51.08,
+        "confirmPrice": 53.97,
+        "stopLoss": 48.78
+      }
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(81分·甜点3.7/止损3.53)、三一重工(79分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 81,
+        "tag": "一进二主升",
+        "sweetSpot": 3.7,
+        "confirmPrice": 3.88,
+        "stopLoss": 3.53
+      },
+      {
+        "code": "600031",
+        "name": "三一重工",
+        "score": 79,
+        "tag": "主板波段",
+        "sweetSpot": 18.34,
+        "confirmPrice": 19.37,
+        "stopLoss": 17.51
+      },
+      {
+        "code": "601012",
+        "name": "隆基绿能",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 11.5,
+        "confirmPrice": 12.09,
+        "stopLoss": 10.98
+      }
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(80分·甜点4.08/止损3.77)、通富微电(77分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 4.08,
+        "confirmPrice": 4.27,
+        "stopLoss": 3.77
+      },
+      {
+        "code": "002156",
+        "name": "通富微电",
+        "score": 77,
+        "tag": "一进二预演",
+        "sweetSpot": 41.7,
+        "confirmPrice": 43.68,
+        "stopLoss": 39.82
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 77,
+        "tag": "一进二预演",
+        "sweetSpot": 50.96,
+        "confirmPrice": 53.4,
+        "stopLoss": 48.67
+      }
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 利欧股份(83分·甜点4.32/止损4.01)、药明康德(81分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 83,
+        "tag": "一进二预演",
+        "sweetSpot": 4.32,
+        "confirmPrice": 4.53,
+        "stopLoss": 4.01
+      },
+      {
+        "code": "603259",
+        "name": "药明康德",
+        "score": 81,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 146.01,
+        "confirmPrice": 162.82,
+        "stopLoss": 139.44
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 4.48,
+        "confirmPrice": 4.7,
+        "stopLoss": 4.14
+      }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(86分·甜点4.93/止损4.56)、国光电器(85分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 86,
+        "tag": "连板核心趋势",
+        "sweetSpot": 4.93,
+        "confirmPrice": 5.17,
+        "stopLoss": 4.56
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 85,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 9.32,
+        "confirmPrice": 10.91,
+        "stopLoss": 8.9
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 72,
+        "tag": "主板波段",
+        "sweetSpot": 24.11,
+        "confirmPrice": 25.8,
+        "stopLoss": 22.84
+      }
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(86分·甜点5.43/止损5.01)、国光电器(85分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 86,
+        "tag": "连板核心趋势",
+        "sweetSpot": 5.43,
+        "confirmPrice": 5.69,
+        "stopLoss": 5.01
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 85,
+        "tag": "吸筹反包",
+        "sweetSpot": 9.9,
+        "confirmPrice": 10.91,
+        "stopLoss": 9.44
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 74,
+        "tag": "主板波段",
+        "sweetSpot": 45.67,
+        "confirmPrice": 48.01,
+        "stopLoss": 43.16
+      }
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 国光电器(81分·甜点11.24/止损10.38)、拓普集团(74分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 81,
+        "tag": "一进二预演",
+        "sweetSpot": 11.24,
+        "confirmPrice": 11.78,
+        "stopLoss": 10.38
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 74,
+        "tag": "主板波段",
+        "sweetSpot": 46.67,
+        "confirmPrice": 49.78,
+        "stopLoss": 44.06
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 73,
+        "tag": "主板波段",
+        "sweetSpot": 4.23,
+        "confirmPrice": 4.49,
+        "stopLoss": 4.04
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 大众交通(70分·甜点4.13/止损3.94)、拓普集团(67分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "600611",
+        "name": "大众交通",
+        "score": 70,
+        "tag": "主板波段",
+        "sweetSpot": 4.13,
+        "confirmPrice": 4.58,
+        "stopLoss": 3.94
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 67,
+        "tag": "主板波段",
+        "sweetSpot": 48.94,
+        "confirmPrice": 52.69,
+        "stopLoss": 46.64
+      },
+      {
+        "code": "002050",
+        "name": "三花智控",
+        "score": 65,
+        "tag": "主板波段",
+        "sweetSpot": 35.31,
+        "confirmPrice": 37.37,
+        "stopLoss": 33.47
+      }
+    ]
+  },
+  {
+    "date": "2026-11-13",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 闽发铝业(70分·甜点5.77/止损5.5)、东山精密(66分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 70,
+        "tag": "吸筹反包",
+        "sweetSpot": 5.77,
+        "confirmPrice": 6.37,
+        "stopLoss": 5.5
+      },
+      {
+        "code": "002384",
+        "name": "东山精密",
+        "score": 66,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 90.61,
+        "confirmPrice": 128.53,
+        "stopLoss": 86.53
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 62,
+        "tag": "主板波段",
+        "sweetSpot": 10.63,
+        "confirmPrice": 11.43,
+        "stopLoss": 9.95
+      }
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 华东重机(79分·甜点5.46/止损5.04)、格力电器(68分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 79,
+        "tag": "一进二预演",
+        "sweetSpot": 5.46,
+        "confirmPrice": 5.72,
+        "stopLoss": 5.04
+      },
+      {
+        "code": "000651",
+        "name": "格力电器",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 39.42,
+        "confirmPrice": 41.08,
+        "stopLoss": 37.65
+      },
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 31.36,
+        "confirmPrice": 32.63,
+        "stopLoss": 29.3
+      }
+    ]
+  },
+  {
+    "date": "2026-11-17",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 华东重机(87分·甜点6/止损5.54)、燕京啤酒(75分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 87,
+        "tag": "一进二主升",
+        "sweetSpot": 6,
+        "confirmPrice": 6.28,
+        "stopLoss": 5.54
+      },
+      {
+        "code": "000729",
+        "name": "燕京啤酒",
+        "score": 75,
+        "tag": "主板波段",
+        "sweetSpot": 11.19,
+        "confirmPrice": 11.73,
+        "stopLoss": 10.69
+      },
+      {
+        "code": "002415",
+        "name": "海康威视",
+        "score": 72,
+        "tag": "主板波段",
+        "sweetSpot": 34.9,
+        "confirmPrice": 36.29,
+        "stopLoss": 33.33
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(93分·甜点29.79/止损28.45)、华东重机(80分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 93,
+        "tag": "准地天反包",
+        "sweetSpot": 29.79,
+        "confirmPrice": 32.53,
+        "stopLoss": 28.45
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 6.6,
+        "confirmPrice": 6.91,
+        "stopLoss": 6.1
+      },
+      {
+        "code": "000100",
+        "name": "TCL科技",
+        "score": 76,
+        "tag": "主板波段",
+        "sweetSpot": 4.65,
+        "confirmPrice": 4.88,
+        "stopLoss": 4.44
+      }
+    ]
+  },
+  {
+    "date": "2026-11-19",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 鸿博股份(88分·甜点10.19/止损9.73)、华东重机(80分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002229",
+        "name": "鸿博股份",
+        "score": 88,
+        "tag": "准地天反包",
+        "sweetSpot": 10.19,
+        "confirmPrice": 11.08,
+        "stopLoss": 9.73
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 7.26,
+        "confirmPrice": 7.61,
+        "stopLoss": 6.71
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 76,
+        "tag": "一进二预演",
+        "sweetSpot": 6.02,
+        "confirmPrice": 6.31,
+        "stopLoss": 5.61
+      }
+    ]
+  },
+  {
+    "date": "2026-11-20",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 证通电子(89分·甜点5.85/止损5.59)、九阳股份(80分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 89,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 5.85,
+        "confirmPrice": 6.73,
+        "stopLoss": 5.59
+      },
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 80,
+        "tag": "准地天反包",
+        "sweetSpot": 29.49,
+        "confirmPrice": 32.21,
+        "stopLoss": 28.16
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 66,
+        "tag": "主板波段",
+        "sweetSpot": 53.73,
+        "confirmPrice": 60.62,
+        "stopLoss": 51.31
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 荣联科技(85分·甜点7.15/止损6.66)、华东重机(73分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 85,
+        "tag": "一进二预演",
+        "sweetSpot": 7.15,
+        "confirmPrice": 7.49,
+        "stopLoss": 6.66
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 73,
+        "tag": "吸筹反包",
+        "sweetSpot": 7.07,
+        "confirmPrice": 8.13,
+        "stopLoss": 6.73
+      },
+      {
+        "code": "600031",
+        "name": "三一重工",
+        "score": 68,
+        "tag": "主板波段",
+        "sweetSpot": 18.91,
+        "confirmPrice": 19.64,
+        "stopLoss": 18.06
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 荣联科技(95分·甜点7.87/止损7.27)、拓普集团(87分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 95,
+        "tag": "一进二主升",
+        "sweetSpot": 7.87,
+        "confirmPrice": 8.25,
+        "stopLoss": 7.27
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 87,
+        "tag": "一进二预演",
+        "sweetSpot": 52.13,
+        "confirmPrice": 54.61,
+        "stopLoss": 48.16
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 77,
+        "tag": "一进二预演",
+        "sweetSpot": 8.02,
+        "confirmPrice": 8.4,
+        "stopLoss": 7.41
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(92分·甜点34.52/止损31.9)、拓普集团(91分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 92,
+        "tag": "一进二主升",
+        "sweetSpot": 34.52,
+        "confirmPrice": 36.17,
+        "stopLoss": 31.9
+      },
+      {
+        "code": "601689",
+        "name": "拓普集团",
+        "score": 91,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 51.32,
+        "confirmPrice": 56.41,
+        "stopLoss": 49.01
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 85,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 7.33,
+        "confirmPrice": 8.81,
+        "stopLoss": 7
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(89分·甜点37.98/止损35.09)、荣联科技(81分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 89,
+        "tag": "连板核心趋势",
+        "sweetSpot": 37.98,
+        "confirmPrice": 39.79,
+        "stopLoss": 35.09
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 81,
+        "tag": "吸筹反包",
+        "sweetSpot": 8.41,
+        "confirmPrice": 8.81,
+        "stopLoss": 7.77
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 79,
+        "tag": "一进二预演",
+        "sweetSpot": 6.31,
+        "confirmPrice": 6.62,
+        "stopLoss": 5.83
+      }
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 九阳股份(89分·甜点39.6/止损37.82)、证通电子(87分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002242",
+        "name": "九阳股份",
+        "score": 89,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 39.6,
+        "confirmPrice": 43.07,
+        "stopLoss": 37.82
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 87,
+        "tag": "一进二主升",
+        "sweetSpot": 6.94,
+        "confirmPrice": 7.28,
+        "stopLoss": 6.42
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 64,
+        "tag": "主板波段",
+        "sweetSpot": 8.01,
+        "confirmPrice": 8.89,
+        "stopLoss": 7.58
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 证通电子(80分·甜点7.64/止损7.06)、中信证券(79分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 7.64,
+        "confirmPrice": 8.01,
+        "stopLoss": 7.06
+      },
+      {
+        "code": "600030",
+        "name": "中信证券",
+        "score": 79,
+        "tag": "主板波段",
+        "sweetSpot": 25.49,
+        "confirmPrice": 26.92,
+        "stopLoss": 24.34
+      },
+      {
+        "code": "600536",
+        "name": "中国软件",
+        "score": 77,
+        "tag": "一进二预演",
+        "sweetSpot": 27.63,
+        "confirmPrice": 28.95,
+        "stopLoss": 26.39
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 中国长城(85分·甜点11.71/止损11.18)、电科网安(83分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "score": 85,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 11.71,
+        "confirmPrice": 12.74,
+        "stopLoss": 11.18
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 83,
+        "tag": "一进二预演",
+        "sweetSpot": 13.3,
+        "confirmPrice": 13.93,
+        "stopLoss": 12.48
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 83,
+        "tag": "一进二主升",
+        "sweetSpot": 56.97,
+        "confirmPrice": 59.69,
+        "stopLoss": 52.63
+      }
+    ]
+  },
+  {
+    "date": "2026-12-02",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 荣联科技(84分·甜点9.84/止损9.4)、证通电子(80分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 84,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 9.84,
+        "confirmPrice": 11.11,
+        "stopLoss": 9.4
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "score": 80,
+        "tag": "连板核心趋势",
+        "sweetSpot": 9.25,
+        "confirmPrice": 9.69,
+        "stopLoss": 8.54
+      },
+      {
+        "code": "600584",
+        "name": "长电科技",
+        "score": 80,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 56.25,
+        "confirmPrice": 61.19,
+        "stopLoss": 53.72
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 荣联科技(83分·甜点11.28/止损10.42)、中国稀土(78分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 83,
+        "tag": "吸筹反包",
+        "sweetSpot": 11.28,
+        "confirmPrice": 11.82,
+        "stopLoss": 10.42
+      },
+      {
+        "code": "000831",
+        "name": "中国稀土",
+        "score": 78,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 42.48,
+        "confirmPrice": 52.45,
+        "stopLoss": 40.57
+      },
+      {
+        "code": "600611",
+        "name": "大众交通",
+        "score": 76,
+        "tag": "一进二预演",
+        "sweetSpot": 4.15,
+        "confirmPrice": 4.34,
+        "stopLoss": 3.83
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 大众交通(84分·甜点4.13/止损3.94)、荣联科技(83分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "600611",
+        "name": "大众交通",
+        "score": 84,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 4.13,
+        "confirmPrice": 4.58,
+        "stopLoss": 3.94
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "score": 83,
+        "tag": "一进二主升",
+        "sweetSpot": 12.41,
+        "confirmPrice": 13,
+        "stopLoss": 11.47
+      },
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 82,
+        "tag": "一进二预演",
+        "sweetSpot": 4.33,
+        "confirmPrice": 4.54,
+        "stopLoss": 4
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 利欧股份(89分·甜点4.34/止损4.14)、东信和平(85分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "score": 89,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 4.34,
+        "confirmPrice": 4.72,
+        "stopLoss": 4.14
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 85,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 13.13,
+        "confirmPrice": 14.34,
+        "stopLoss": 12.54
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 81,
+        "tag": "一进二主升",
+        "sweetSpot": 16.66,
+        "confirmPrice": 17.45,
+        "stopLoss": 15.39
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 伊利股份(83分·甜点33.86/止损31.8)、闽发铝业(83分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "600887",
+        "name": "伊利股份",
+        "score": 83,
+        "tag": "主板波段",
+        "sweetSpot": 33.86,
+        "confirmPrice": 35.93,
+        "stopLoss": 31.8
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 83,
+        "tag": "一进二预演",
+        "sweetSpot": 4.47,
+        "confirmPrice": 4.69,
+        "stopLoss": 4.14
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 82,
+        "tag": "连板核心趋势",
+        "sweetSpot": 18.32,
+        "confirmPrice": 19.2,
+        "stopLoss": 16.93
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 上海贝岭(88分·甜点21.57/止损20.6)、电科网安(86分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "600171",
+        "name": "上海贝岭",
+        "score": 88,
+        "tag": "准地天反包",
+        "sweetSpot": 21.57,
+        "confirmPrice": 23.53,
+        "stopLoss": 20.6
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 86,
+        "tag": "连板核心趋势",
+        "sweetSpot": 20.15,
+        "confirmPrice": 21.11,
+        "stopLoss": 18.62
+      },
+      {
+        "code": "002578",
+        "name": "闽发铝业",
+        "score": 84,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 4.57,
+        "confirmPrice": 6.37,
+        "stopLoss": 4.36
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 一鸣食品(90分·甜点18.89/止损18.04)、中国长城(87分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 90,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 18.89,
+        "confirmPrice": 23.82,
+        "stopLoss": 18.04
+      },
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "score": 87,
+        "tag": "一进二预演",
+        "sweetSpot": 14.39,
+        "confirmPrice": 15.08,
+        "stopLoss": 13.3
+      },
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 86,
+        "tag": "连板核心趋势",
+        "sweetSpot": 22.17,
+        "confirmPrice": 23.23,
+        "stopLoss": 20.48
+      }
+    ]
+  },
+  {
+    "date": "2026-12-11",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 电科网安(89分·甜点22.11/止损21.12)、一鸣食品(86分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002268",
+        "name": "电科网安",
+        "score": 89,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 22.11,
+        "confirmPrice": 24.06,
+        "stopLoss": 21.12
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 86,
+        "tag": "吸筹反包",
+        "sweetSpot": 21.23,
+        "confirmPrice": 22.24,
+        "stopLoss": 19.61
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 85,
+        "tag": "一进二主升",
+        "sweetSpot": 15.56,
+        "confirmPrice": 16.31,
+        "stopLoss": 14.38
+      }
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 国光电器(87分·甜点9.41/止损8.89)、东信和平(87分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 87,
+        "tag": "一进二预演",
+        "sweetSpot": 9.41,
+        "confirmPrice": 9.86,
+        "stopLoss": 8.89
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 87,
+        "tag": "连板核心趋势",
+        "sweetSpot": 17.12,
+        "confirmPrice": 17.94,
+        "stopLoss": 15.82
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 85,
+        "tag": "一进二主升",
+        "sweetSpot": 23.35,
+        "confirmPrice": 24.47,
+        "stopLoss": 21.58
+      }
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 国光电器(96分·甜点9.3/止损8.88)、一鸣食品(86分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 96,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 9.3,
+        "confirmPrice": 10.82,
+        "stopLoss": 8.88
+      },
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "score": 86,
+        "tag": "连板核心趋势",
+        "sweetSpot": 25.69,
+        "confirmPrice": 26.91,
+        "stopLoss": 23.73
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "score": 70,
+        "tag": "吸筹反包",
+        "sweetSpot": 9.83,
+        "confirmPrice": 10.75,
+        "stopLoss": 9.36
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 上海贝岭(80分·甜点25.16/止损23.24)、国光电器(78分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "600171",
+        "name": "上海贝岭",
+        "score": 80,
+        "tag": "一进二预演",
+        "sweetSpot": 25.16,
+        "confirmPrice": 26.36,
+        "stopLoss": 23.24
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 78,
+        "tag": "吸筹反包",
+        "sweetSpot": 9.66,
+        "confirmPrice": 10.52,
+        "stopLoss": 9.21
+      },
+      {
+        "code": "601127",
+        "name": "赛力斯",
+        "score": 76,
+        "tag": "一进二预演",
+        "sweetSpot": 44.7,
+        "confirmPrice": 46.83,
+        "stopLoss": 41.3
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 东信和平(80分·甜点15.56/止损14.71)、国光电器(79分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 80,
+        "tag": "准地天反包",
+        "sweetSpot": 15.56,
+        "confirmPrice": 17.95,
+        "stopLoss": 14.71
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 79,
+        "tag": "一进二预演",
+        "sweetSpot": 10.96,
+        "confirmPrice": 11.49,
+        "stopLoss": 10.13
+      },
+      {
+        "code": "600171",
+        "name": "上海贝岭",
+        "score": 75,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 23.86,
+        "confirmPrice": 27.97,
+        "stopLoss": 22.79
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 太极股份(85分·甜点12.82/止损11.88)、国光电器(85分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 85,
+        "tag": "一进二预演",
+        "sweetSpot": 12.82,
+        "confirmPrice": 13.44,
+        "stopLoss": 11.88
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 85,
+        "tag": "一进二主升",
+        "sweetSpot": 12.06,
+        "confirmPrice": 12.63,
+        "stopLoss": 11.14
+      },
+      {
+        "code": "603501",
+        "name": "韦尔股份",
+        "score": 75,
+        "tag": "主板波段",
+        "sweetSpot": 78.72,
+        "confirmPrice": 90.72,
+        "stopLoss": 75.18
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 太极股份(92分·甜点14.11/止损13.03)、东信和平(92分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002368",
+        "name": "太极股份",
+        "score": 92,
+        "tag": "一进二主升",
+        "sweetSpot": 14.11,
+        "confirmPrice": 14.78,
+        "stopLoss": 13.03
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 92,
+        "tag": "准地天反包",
+        "sweetSpot": 17.44,
+        "confirmPrice": 19.05,
+        "stopLoss": 16.66
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "score": 86,
+        "tag": "连板核心趋势",
+        "sweetSpot": 13.26,
+        "confirmPrice": 13.89,
+        "stopLoss": 12.25
+      }
+    ]
+  },
+  {
+    "date": "2026-12-22",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 峨眉山Ａ(90分·甜点15.8/止损15.17)、启明星辰(89分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "000888",
+        "name": "峨眉山Ａ",
+        "score": 90,
+        "tag": "一进二主升",
+        "sweetSpot": 15.8,
+        "confirmPrice": 16.95,
+        "stopLoss": 15.17
+      },
+      {
+        "code": "002439",
+        "name": "启明星辰",
+        "score": 89,
+        "tag": "一进二预演",
+        "sweetSpot": 15.83,
+        "confirmPrice": 16.98,
+        "stopLoss": 15.2
+      },
+      {
+        "code": "601360",
+        "name": "三六零",
+        "score": 89,
+        "tag": "一进二预演",
+        "sweetSpot": 8.41,
+        "confirmPrice": 9.02,
+        "stopLoss": 8.07
+      }
+    ]
+  },
+  {
+    "date": "2026-12-23",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 红太阳(94分·甜点5.82/止损5.59)、奥普光电(89分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "score": 94,
+        "tag": "一进二主升",
+        "sweetSpot": 5.82,
+        "confirmPrice": 6.24,
+        "stopLoss": 5.59
+      },
+      {
+        "code": "002338",
+        "name": "奥普光电",
+        "score": 89,
+        "tag": "一进二预演",
+        "sweetSpot": 42.92,
+        "confirmPrice": 46.05,
+        "stopLoss": 41.2
+      },
+      {
+        "code": "002406",
+        "name": "远东传动",
+        "score": 88,
+        "tag": "一进二预演",
+        "sweetSpot": 6.83,
+        "confirmPrice": 7.32,
+        "stopLoss": 6.56
+      }
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 奥普光电(92分·甜点47.21/止损45.32)、安记食品(91分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002338",
+        "name": "奥普光电",
+        "score": 92,
+        "tag": "一进二主升",
+        "sweetSpot": 47.21,
+        "confirmPrice": 50.66,
+        "stopLoss": 45.32
+      },
+      {
+        "code": "603696",
+        "name": "安记食品",
+        "score": 91,
+        "tag": "一进二主升",
+        "sweetSpot": 14.53,
+        "confirmPrice": 15.59,
+        "stopLoss": 13.95
+      },
+      {
+        "code": "002889",
+        "name": "东方嘉盛",
+        "score": 85,
+        "tag": "一进二预演",
+        "sweetSpot": 15.75,
+        "confirmPrice": 16.9,
+        "stopLoss": 15.12
+      }
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 东信和平(95分·甜点20.57/止损19)、恒宝股份(93分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 95,
+        "tag": "一进二主升",
+        "sweetSpot": 20.57,
+        "confirmPrice": 21.55,
+        "stopLoss": 19
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "score": 93,
+        "tag": "一进二主升",
+        "sweetSpot": 12.03,
+        "confirmPrice": 12.6,
+        "stopLoss": 11.11
+      },
+      {
+        "code": "002889",
+        "name": "东方嘉盛",
+        "score": 93,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 15.74,
+        "confirmPrice": 17.39,
+        "stopLoss": 15.03
+      }
+    ]
+  }
+]
