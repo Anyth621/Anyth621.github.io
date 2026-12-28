@@ -322,6 +322,10 @@
     }
     const isPrev = state.dayMode === 'prev' && validPrev;
     const list = isPrev ? (validPrev.rankings?.[state.logicId] || []) : (DATA.rankings[state.logicId] || []);
+    const otherLogicId = state.logicId === 'L1' ? 'L2' : 'L1';
+    const otherLogicName = otherLogicId === 'L1' ? '拔神（测试）' : '小小';
+    const otherList = isPrev ? (validPrev.rankings?.[otherLogicId] || []) : (DATA.rankings[otherLogicId] || []);
+    const otherScoreMap = new Map(otherList.map((x) => [x.code, x.score]));
     if (!list.length) {
       renderPlaceholder(wrap, `${state.logicId} 暂无标的`);
       return;
@@ -349,13 +353,18 @@
       const exitLine = s.exitConditions?.[0] || '跌破止损位离场';
 
       const isStar = starredSet.has(s.code);
-      const matched = s.matchedLogics && s.matchedLogics.length ? s.matchedLogics : [s.logicId];
-      const logicTags = matched.map((id) => `<span class="tag-logic tag-logic-${id}">${id}</span>`).join('');
-      const multiTag = s.isMultiLogic ? '<span class="tag-multi">多逻辑共振</span>' : '';
+      const otherSc = otherScoreMap.get(s.code);
+      const otherScHtml = otherSc != null
+        ? `<span class="other-logic-score" title="来源于 ${otherLogicName} 的个股打分">(${otherSc})</span>`
+        : '';
+      const mls = Array.isArray(s.matchedMainlines) ? s.matchedMainlines : [];
+      const isMultiMl = Boolean(s.isMultiMainline && mls.length >= 2);
+      const mlTags = mls.map((name) => `<span class="tag-logic tag-ml-chip">${name}</span>`).join('');
+      const multiTag = isMultiMl ? `<span class="tag-multi" title="${mls.join(' / ')}">${mls.length}主线共振</span>` : '';
       const nextBadge = isPrev && s.nextDayPct != null
         ? `<span class="tag-note" style="color:${s.nextDayPct >= 0 ? '#fca5a5' : '#86efac'};border-color:${s.nextDayPct >= 0 ? 'rgba(239,68,68,0.5)' : 'rgba(34,197,94,0.5)'};">今日实走 ${fmtPct(s.nextDayPct)}</span>`
         : '';
-      return `<tr class="${s.isMultiLogic ? 'row-multi' : ''}">
+      return `<tr class="${isMultiMl ? 'row-multi' : ''}">
         <td class="score-cell">
           <div class="score-box">
             <div class="score-num" style="color:${s.tier.color}">${s.score}</div>
@@ -368,12 +377,12 @@
         <td class="stock-cell">
           <div class="stock-title-row">
             <button class="star-btn ${isStar ? 'starred' : ''}" data-star="${s.code}" title="加入/移出明日自选">★</button>
-            <a class="stock-link stock-name-hover ${s.isMultiLogic ? 'multi-name' : ''}" href="${eastmoneyUrl(s.code)}" target="_blank" rel="noopener noreferrer" data-code="${s.code}" title="点击跳转东方财富详情页 · 悬停查看日K与四副图">${s.name}</a>
+            <a class="stock-link stock-name-hover ${isMultiMl ? 'multi-name' : ''}" href="${eastmoneyUrl(s.code)}" target="_blank" rel="noopener noreferrer" data-code="${s.code}" title="点击跳转东方财富详情页 · 悬停查看日K与四副图">${s.name}</a>${otherScHtml}
             ${limitTag}
           </div>
           <div class="stock-sub">${s.code} · ${s.industry}${s.floatCapYi ? ` · 流通${s.floatCapYi}亿` : ''}</div>
           <div class="stock-tags">
-            ${logicTags}
+            ${mlTags}
             ${multiTag}
             ${nextBadge}
             ${noteTag}
@@ -427,7 +436,7 @@
       <tbody>${rows || '<tr><td colspan="7" style="text-align:center;padding:30px;color:#8b93a7;">无匹配标的</td></tr>'}</tbody>
     </table>`;
 
-    renderRankingCards(filtered);
+    renderRankingCards(filtered, otherScoreMap, otherLogicName);
     bindHoverCharts(filtered);
     document.querySelectorAll('.star-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -459,7 +468,7 @@
     if (changed && state.view === 'rankings') renderRankings();
   }
 
-  function renderRankingCards(filtered) {
+  function renderRankingCards(filtered, otherScoreMap = new Map(), otherLogicName = '') {
     const deck = $('#rankingCardDeck');
     if (!deck) return;
     if (!document.body.classList.contains('compact-mode')) {
@@ -475,9 +484,14 @@
     deck.innerHTML = filtered.map((s, idx) => {
       const pctCls = s.pct >= 0 ? 'up' : 'down';
       const stars = '★'.repeat(s.tier.stars);
-      const isMulti = Boolean(s.isMultiLogic && s.matchedLogics?.length > 1);
-      const logicTags = (s.matchedLogics || [s.logicId]).map((id) => `<span class="tag-logic tag-logic-${id}">${id}</span>`).join('');
-      const multiTag = isMulti ? '<span class="tag-multi">多逻辑共振</span>' : '';
+      const mls = Array.isArray(s.matchedMainlines) ? s.matchedMainlines : [];
+      const isMulti = Boolean(s.isMultiMainline && mls.length >= 2);
+      const mlTags = mls.map((name) => `<span class="tag-logic tag-ml-chip">${name}</span>`).join('');
+      const multiTag = isMulti ? `<span class="tag-multi" title="${mls.join(' / ')}">${mls.length}主线共振</span>` : '';
+      const otherSc = otherScoreMap.get(s.code);
+      const otherScHtml = otherSc != null
+        ? `<span class="other-logic-score" title="来源于 ${otherLogicName} 的个股打分">(${otherSc})</span>`
+        : '';
       const limitTag = s.limitUps > 0 ? `<span class="limit-badge">${s.limitUps}连板</span>` : '';
       const isStar = starredSet.has(s.code);
       const reasons = (s.selectReasons || []).map((r) => `<span class="cond-chip">${r}</span>`).join('');
@@ -497,11 +511,11 @@
         <div class="sc-hero-center">
           <div class="sc-name-row">
             <button class="star-btn ${isStar ? 'starred' : ''}" data-star="${s.code}" title="收藏明日自选">${isStar ? '★' : '☆'}</button>
-            <a class="stock-link ${isMulti ? 'multi-name' : ''}" href="${emUrl}" target="_blank" rel="noopener">${s.name}</a>
+            <a class="stock-link ${isMulti ? 'multi-name' : ''}" href="${emUrl}" target="_blank" rel="noopener">${s.name}</a>${otherScHtml}
             ${limitTag}
           </div>
           <div class="sc-sub-hero">${s.code} · ${s.industry}${s.floatCapYi ? ` · 流通${s.floatCapYi}亿` : ''}</div>
-          <div class="stock-tags sc-tags-hero">${logicTags}${multiTag}</div>
+          <div class="stock-tags sc-tags-hero">${mlTags}${multiTag}</div>
         </div>
         <div class="sc-conds">
           <div class="cond-group">

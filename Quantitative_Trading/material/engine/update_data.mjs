@@ -770,8 +770,12 @@ async function main() {
   }
   // Build live mainline membership map (preferring active/revival > retreating) so L1 & L2 truly understand L0 mainlines
   const stockMainlineMap = new Map();
+  const stockAllMainlinesMap = new Map();
   for (const ml of mainlines) {
     for (const m of (ml.members || [])) {
+      if (!stockAllMainlinesMap.has(m.code)) stockAllMainlinesMap.set(m.code, []);
+      const arr = stockAllMainlinesMap.get(m.code);
+      if (!arr.includes(ml.name)) arr.push(ml.name);
       const prev = stockMainlineMap.get(m.code);
       const isRet = ml.stage === '大幅退潮' || ml.stage === '退潮预警';
       if (!prev || (prev.isRet && !isRet)) {
@@ -799,6 +803,11 @@ async function main() {
   addHits(l2Ranked, 'L2');
   attachResonance(l1Ranked, 'L1');
   attachResonance(l2Ranked, 'L2');
+  for (const item of [...l1Ranked, ...l2Ranked]) {
+    const mls = stockAllMainlinesMap.get(item.code) || [];
+    item.matchedMainlines = mls;
+    item.isMultiMainline = mls.length >= 2;
+  }
 
   // Keep extra mainline K-lines in a dedicated field so hover K-line works for 100% of modal stocks
   // WITHOUT polluting today's klines pool during --rescore!
@@ -840,33 +849,47 @@ async function main() {
       const prevCodeSet = new Set(Object.keys(prevSnap.klines || {}));
       for (const cw of CORE_WATCHLIST) prevCodeSet.add(cw.code);
 
-      for (const code of prevCodeSet) {
-        const rawKl = prevSnap.klines?.[code] || uniByCode.get(code)?.klines || pitByCode.get(code)?.klines;
-        if (!Array.isArray(rawKl)) continue;
-        const cutKl = rawKl.filter((k) => k.date <= prevDate);
-        if (cutKl.length < 25 || cutKl[cutKl.length - 1].date !== prevDate) continue;
-        const meta = prevMetaMap.get(code) || {};
-        const stObj = {
-          code,
-          name: meta.name || code,
-          industry: meta.industry || '热点主线',
-          floatCapYi: meta.floatCapYi || 0,
-          note: meta.note || '',
-          klines: cutKl
-        };
-        if (stObj.name === stObj.code) continue;
-        const tBar = todayCloseMap.get(code);
-        const nextDayPct = tBar && tBar.date === latestDate ? tBar.pct : null;
-        const pIdx = cutKl.length - 1;
-        const s1 = scoreStockL1At(stObj, pIdx, prevLhb?.get(code) || null);
-        if (s1) { s1.note = stObj.note; s1.nextDayPct = nextDayPct; prevL1.push(s1); }
-        const s2 = scoreStockL2At(stObj, pIdx);
-        if (s2) { s2.note = stObj.note; s2.nextDayPct = nextDayPct; prevL2.push(s2); }
-        if (!klineMap[code]) prevKlines[code] = cutKl;
+      // Preserve the EXACT locked rankings from prevSnap (what was actually shown in yesterday's pre-market plan!)
+      // Only attach today's real nextDayPct so post-market verification matches 1-to-1 with yesterday's plan!
+      if (prevSnap.rankings?.L1?.length && prevSnap.rankings?.L2?.length) {
+        const attachNextPct = (arr) => arr.map((item) => {
+          const tBar = todayCloseMap.get(item.code);
+          const nextDayPct = tBar && tBar.date === latestDate ? tBar.pct : null;
+          if (!klineMap[item.code] && prevSnap.klines?.[item.code]) {
+            prevKlines[item.code] = prevSnap.klines[item.code];
+          }
+          return { ...item, nextDayPct };
+        });
+        prevL1.push(...attachNextPct(prevSnap.rankings.L1));
+        prevL2.push(...attachNextPct(prevSnap.rankings.L2));
+      } else {
+        for (const code of prevCodeSet) {
+          const rawKl = prevSnap.klines?.[code] || uniByCode.get(code)?.klines || pitByCode.get(code)?.klines;
+          if (!Array.isArray(rawKl)) continue;
+          const cutKl = rawKl.filter((k) => k.date <= prevDate);
+          if (cutKl.length < 25 || cutKl[cutKl.length - 1].date !== prevDate) continue;
+          const meta = prevMetaMap.get(code) || {};
+          const stObj = {
+            code,
+            name: meta.name || code,
+            industry: meta.industry || '热点主线',
+            floatCapYi: meta.floatCapYi || 0,
+            note: meta.note || '',
+            klines: cutKl
+          };
+          if (stObj.name === stObj.code) continue;
+          const tBar = todayCloseMap.get(code);
+          const nextDayPct = tBar && tBar.date === latestDate ? tBar.pct : null;
+          const pIdx = cutKl.length - 1;
+          const s1 = scoreStockL1At(stObj, pIdx, prevLhb?.get(code) || null);
+          if (s1) { s1.note = stObj.note; s1.nextDayPct = nextDayPct; prevL1.push(s1); }
+          const s2 = scoreStockL2At(stObj, pIdx);
+          if (s2) { s2.note = stObj.note; s2.nextDayPct = nextDayPct; prevL2.push(s2); }
+          if (!klineMap[code]) prevKlines[code] = cutKl;
+        }
+        prevL1.sort(sortDet); prevL1.forEach((x, i) => { x.rank = i + 1; });
+        prevL2.sort(sortDet); prevL2.forEach((x, i) => { x.rank = i + 1; });
       }
-
-      prevL1.sort(sortDet); prevL1.forEach((x, i) => { x.rank = i + 1; });
-      prevL2.sort(sortDet); prevL2.forEach((x, i) => { x.rank = i + 1; });
 
       // Attach multi-logic resonance tags for yesterday too
       const prevHits = new Map();

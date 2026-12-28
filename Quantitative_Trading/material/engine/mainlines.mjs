@@ -45,7 +45,8 @@ async function fetchConceptBoards(code) {
 export const MAINLINE_EXTRA_WATCH = [
   '000573', '000026', '002708', '002086', '002696', '603330',
   '600721', '688265', '603127', '600664', '000721', '600857', '600838',
-  '002212' // 天融信
+  '002212', // 天融信
+  '600241'  // 时代万恒
 ];
 
 const THEME_DEFS = [
@@ -391,8 +392,10 @@ export async function detectMainlines(rankedL1 = [], rankedL2 = [], klineMap = {
     members.sort((a, b) => {
       const aEarly = a.cycleStartDate < b.cycleStartDate ? 8 : 0;
       const bEarly = b.cycleStartDate < a.cycleStartDate ? 8 : 0;
-      const aScore = a.maxWaveGainPct * 1.15 + aEarly + (a.pct > 0 ? a.pct * 0.6 : 0);
-      const bScore = b.maxWaveGainPct * 1.15 + bEarly + (b.pct > 0 ? b.pct * 0.6 : 0);
+      const aLim = (a.limitUps >= 1 || a.pct >= 9.6) ? 18 : 0;
+      const bLim = (b.limitUps >= 1 || b.pct >= 9.6) ? 18 : 0;
+      const aScore = a.maxWaveGainPct * 1.15 + aEarly + aLim + (a.pct > 0 ? a.pct * 0.6 : 0);
+      const bScore = b.maxWaveGainPct * 1.15 + bEarly + bLim + (b.pct > 0 ? b.pct * 0.6 : 0);
       return bScore - aScore;
     });
 
@@ -562,7 +565,7 @@ export async function detectMainlines(rankedL1 = [], rankedL2 = [], klineMap = {
         }
       }
     }
-    const picked = mergedMembers.slice(0, 12);
+    const picked = mergedMembers.slice(0, 18);
     const notices = await Promise.all(picked.map((m) => fetchStockNoticeInfo(m.code, m, latestDate)));
     const topMembers = picked.map((m, i) => ({
       ...m,
@@ -684,5 +687,7 @@ export async function detectMainlines(rankedL1 = [], rankedL2 = [], klineMap = {
     if (aRev !== bRev && Math.abs(a.temperature - b.temperature) < 20) return bRev - aRev;
     return b.temperature - a.temperature;
   });
-  return results.slice(0, 8);
+  const activeKeep = results.filter((r) => (r.inactiveDays || 0) === 0).slice(0, 8);
+  const retainedKeep = results.filter((r) => (r.inactiveDays || 0) === 1);
+  return [...activeKeep, ...retainedKeep];
 }

@@ -398,6 +398,15 @@ body::after {
 .tag-logic-L2 {
   background: rgba(0, 112, 255, 0.24); border: 1px solid rgba(0, 112, 255, 0.55); color: #93c5fd;
 }
+.tag-ml-chip {
+  background: rgba(103, 212, 255, 0.14); border: 1px solid rgba(103, 212, 255, 0.42); color: #bae6fd;
+  font-family: inherit; font-weight: 600;
+}
+.other-logic-score {
+  font-family: var(--mono); font-size: 11px; font-weight: 600; color: var(--text-muted);
+  cursor: help; margin-left: 1px; vertical-align: baseline;
+}
+.other-logic-score:hover { color: var(--gold); }
 .tag-multi {
   font-size: 10px; font-weight: 700; padding: 1px 6px; border-radius: 3px;
   background: linear-gradient(135deg, rgba(255, 128, 0, 0.28), rgba(229, 204, 128, 0.22));

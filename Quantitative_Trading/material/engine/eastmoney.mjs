@@ -395,9 +395,12 @@ export async function fetchMainlineMarketSurgers(limit = 50) {
       for (const r of (json?.data?.diff || [])) {
         if (!r.f12 || !r.f14 || seen.has(r.f12)) continue;
         if (r.f14.includes('ST') || r.f14.includes('退') || /^[NC]/.test(r.f14)) continue;
-        if ((r.f3 || 0) >= 6.5 && (r.f6 || 0) / 1e8 >= 1.5) {
+        const pct = Number(r.f3 || 0);
+        const amtYi = (r.f6 || 0) / 1e8;
+        const minAmt = pct >= 9.5 ? 0.6 : 1.5;
+        if (pct >= 6.5 && amtYi >= minAmt) {
           seen.add(r.f12);
-          out.push({ code: r.f12, name: r.f14, industry: r.f100 || '热点题材', pct: Number(r.f3) });
+          out.push({ code: r.f12, name: r.f14, industry: r.f100 || '热点题材', pct });
         }
       }
     } catch { /* ignore */ }
