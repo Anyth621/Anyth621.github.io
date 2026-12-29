@@ -173,7 +173,7 @@
   }
 
   function renderLogicTabs() {
-    const selectable = DATA.logics.filter((lg) => lg.selectable !== false && lg.status !== 'base');
+    const selectable = DATA.logics.filter((lg) => lg.selectable !== false && lg.status !== 'base' && lg.status !== 'disabled');
     const html = selectable.map((lg) => {
       const active = lg.id === state.logicId ? 'active' : '';
       const ph = lg.status === 'placeholder' ? 'placeholder' : '';
@@ -322,10 +322,26 @@
     }
     const isPrev = state.dayMode === 'prev' && validPrev;
     const list = isPrev ? (validPrev.rankings?.[state.logicId] || []) : (DATA.rankings[state.logicId] || []);
-    const otherLogicId = state.logicId === 'L1' ? 'L2' : 'L1';
-    const otherLogicName = otherLogicId === 'L1' ? '拔神（测试）' : '小小';
-    const otherList = isPrev ? (validPrev.rankings?.[otherLogicId] || []) : (DATA.rankings[otherLogicId] || []);
-    const otherScoreMap = new Map(otherList.map((x) => [x.code, x.score]));
+    const allLogicMeta = (DATA.logics || [])
+      .filter((lg) => lg.selectable !== false && lg.status !== 'base' && lg.status !== 'disabled')
+      .map((lg) => ({ id: lg.id, name: lg.name }));
+    const multiScoreMap = new Map();
+    for (const lm of allLogicMeta) {
+      const lList = isPrev ? (validPrev.rankings?.[lm.id] || []) : (DATA.rankings[lm.id] || []);
+      for (const item of lList) {
+        if (!multiScoreMap.has(item.code)) multiScoreMap.set(item.code, []);
+        multiScoreMap.get(item.code).push({ id: lm.id, name: lm.name, score: item.score });
+      }
+    }
+    const buildAvgScoreBadge = (code) => {
+      const entries = multiScoreMap.get(code) || [];
+      if (!entries.length) return '';
+      const avg = entries.reduce((sum, e) => sum + e.score, 0) / entries.length;
+      const lines = entries.map((e) => `${e.name}(${e.id}): ${e.score}分`);
+      lines.push(`平均分: ${avg.toFixed(1)}分`);
+      const titleText = lines.join('\n');
+      return `<span class="other-logic-score" title="${titleText}">(${Math.round(avg)})</span>`;
+    };
     if (!list.length) {
       renderPlaceholder(wrap, `${state.logicId} 暂无标的`);
       return;
@@ -353,10 +369,7 @@
       const exitLine = s.exitConditions?.[0] || '跌破止损位离场';
 
       const isStar = starredSet.has(s.code);
-      const otherSc = otherScoreMap.get(s.code);
-      const otherScHtml = otherSc != null
-        ? `<span class="other-logic-score" title="来源于 ${otherLogicName} 的个股打分">(${otherSc})</span>`
-        : '';
+      const otherScHtml = buildAvgScoreBadge(s.code);
       const mls = Array.isArray(s.matchedMainlines) ? s.matchedMainlines : [];
       const isMultiMl = Boolean(s.isMultiMainline && mls.length >= 2);
       const mlTags = mls.map((name) => `<span class="tag-logic tag-ml-chip">${name}</span>`).join('');
@@ -436,7 +449,7 @@
       <tbody>${rows || '<tr><td colspan="7" style="text-align:center;padding:30px;color:#8b93a7;">无匹配标的</td></tr>'}</tbody>
     </table>`;
 
-    renderRankingCards(filtered, otherScoreMap, otherLogicName);
+    renderRankingCards(filtered, buildAvgScoreBadge);
     bindHoverCharts(filtered);
     document.querySelectorAll('.star-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -468,7 +481,7 @@
     if (changed && state.view === 'rankings') renderRankings();
   }
 
-  function renderRankingCards(filtered, otherScoreMap = new Map(), otherLogicName = '') {
+  function renderRankingCards(filtered, buildAvgScoreBadge = () => '') {
     const deck = $('#rankingCardDeck');
     if (!deck) return;
     if (!document.body.classList.contains('compact-mode')) {
@@ -488,10 +501,7 @@
       const isMulti = Boolean(s.isMultiMainline && mls.length >= 2);
       const mlTags = mls.map((name) => `<span class="tag-logic tag-ml-chip">${name}</span>`).join('');
       const multiTag = isMulti ? `<span class="tag-multi" title="${mls.join(' / ')}">${mls.length}主线共振</span>` : '';
-      const otherSc = otherScoreMap.get(s.code);
-      const otherScHtml = otherSc != null
-        ? `<span class="other-logic-score" title="来源于 ${otherLogicName} 的个股打分">(${otherSc})</span>`
-        : '';
+      const otherScHtml = buildAvgScoreBadge(s.code);
       const limitTag = s.limitUps > 0 ? `<span class="limit-badge">${s.limitUps}连板</span>` : '';
       const isStar = starredSet.has(s.code);
       const reasons = (s.selectReasons || []).map((r) => `<span class="cond-chip">${r}</span>`).join('');

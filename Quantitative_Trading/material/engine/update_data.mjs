@@ -19,8 +19,10 @@ import {
 import { enrichIndicators } from './indicators.mjs';
 import { scoreStockL1At } from './scoring.mjs';
 import { scoreStockL2At } from './scoring_l2.mjs';
+import { scoreStockL3At } from './scoring_l3.mjs';
 import { simulateL1Bashen } from './sim_l1_bashen.mjs';
 import { simulateL2Xiaoxiao } from './sim_l2_xiaoxiao.mjs';
+import { simulateL3Hunter } from './sim_l3_hunter.mjs';
 import { detectMainlines, MAINLINE_EXTRA_WATCH } from './mainlines.mjs';
 import { BROAD_MARKET_BENCHMARK_POOL, fetchHistoricalLhbByDate } from './unbiased_pool.mjs';
 
@@ -80,7 +82,7 @@ function calcSentiment(l1Ranked) {
   return { temperature: temp, phase, advice, limitUps, redRatio: Math.round((redCount / total) * 100), bigDrop };
 }
 
-function buildPlans(latestDate, l1, l2, bt1, bt2) {
+function buildPlans(latestDate, l1, l2, l3, bt1, bt2, bt3) {
   return {
     L1: {
       preMarket: {
@@ -115,6 +117,24 @@ function buildPlans(latestDate, l1, l2, bt1, bt2) {
         title: '小小 · 盘后验证与形态复盘',
         date: latestDate,
         summary: '',
+        seatHighlights: []
+      }
+    },
+    L3: {
+      preMarket: {
+        title: '主线猎手 · 盘前竞价与执行预案',
+        date: latestDate,
+        summary: '聚焦全主线龙头与跨题材双属性核心，严格执行极窄止损（-4.5%~-4.8%）；空余仓位或分歧等待期可关注可转债/行业ETF进行 T+0 套利。',
+        focusList: (l3 || []).slice(0, 5).map((s) => ({
+          code: s.code, name: s.name, score: s.score,
+          action: `${s.spaceTag} · 甜点 ${s.sweetSpot} / 确认 ${s.confirmPrice} / 止损 ${s.stopLoss}`
+        })),
+        riskChecklist: []
+      },
+      postMarket: {
+        title: '主线猎手 · 盘后验证与形态复盘',
+        date: latestDate,
+        summary: bt3 ? `近一月回测 ${bt3.recent1mReturnPct >= 0 ? '+' : ''}${bt3.recent1mReturnPct}% · 近三月 ${bt3.totalReturnPct >= 0 ? '+' : ''}${bt3.totalReturnPct}% · 胜率 ${bt3.winRatePct}% · 最大回撤 -${bt3.maxDrawdownPct}%` : '',
         seatHighlights: []
       }
     }
@@ -395,6 +415,7 @@ async function main() {
 
   const l1Ranked = [];
   const l2Ranked = [];
+  const l3Ranked = [];
   const klineMap = {};
   for (const stock of universe) {
     const idx = stock.klines.length - 1;
@@ -402,12 +423,15 @@ async function main() {
     if (s1) { s1.note = stock.note; l1Ranked.push(s1); }
     const s2 = scoreStockL2At(stock, idx);
     if (s2) { s2.note = stock.note; l2Ranked.push(s2); }
+    const s3 = scoreStockL3At(stock, idx, null, []);
+    if (s3) { s3.note = stock.note; l3Ranked.push(s3); }
     klineMap[stock.code] = stock.klines.slice(-95);
   }
 
   const sortDet = (a, b) => (b.score - a.score) || ((b.tieBreaker || 0) - (a.tieBreaker || 0)) || a.code.localeCompare(b.code);
   l1Ranked.sort(sortDet); l1Ranked.forEach((x, i) => { x.rank = i + 1; });
   l2Ranked.sort(sortDet); l2Ranked.forEach((x, i) => { x.rank = i + 1; });
+  l3Ranked.sort(sortDet); l3Ranked.forEach((x, i) => { x.rank = i + 1; });
 
   // Multi-logic resonance detection: highlight stocks scoring >= 70 across multiple logics
   const resonanceThreshold = 70;
@@ -422,6 +446,7 @@ async function main() {
   };
   addHits(l1Ranked, 'L1');
   addHits(l2Ranked, 'L2');
+  addHits(l3Ranked, 'L3');
 
   const attachResonance = (arr, selfId) => {
     for (const item of arr) {
@@ -432,6 +457,7 @@ async function main() {
   };
   attachResonance(l1Ranked, 'L1');
   attachResonance(l2Ranked, 'L2');
+  attachResonance(l3Ranked, 'L3');
 
   // PERMANENTLY LOCKED DATE-INVARIANT BENCHMARK POOL (never drifts across days!)
   // Seeded once from bt_benchmark_2026-12-21.json (or earliest available), only appends new trailing bars!
@@ -566,14 +592,17 @@ async function main() {
   // Completely decoupled independent T+1 simulators (PERMANENT fixed start 2026-09-21 & strict endDate <= latestDate!)
   const bt1 = simulateL1Bashen(pitPool, historicalLhbByDate, 180, '2026-09-21', archivedRankingsByDate, latestDate);
   const bt2 = simulateL2Xiaoxiao(pitPool, 180, '2026-09-21', archivedRankingsByDate, latestDate);
+  const bt3 = simulateL3Hunter(pitPool, 180, '2026-09-21', archivedRankingsByDate, latestDate);
 
   // Archive 3-month daily pre-market plans to disk for historical review
   const plansArchiveDir = path.join(WEB_DATA_DIR, 'history_plans');
   fs.mkdirSync(plansArchiveDir, { recursive: true });
   atomicWrite(path.join(plansArchiveDir, 'L1_plans_3m.json'), JSON.stringify(bt1.dailyPlans || [], null, 2));
   atomicWrite(path.join(plansArchiveDir, 'L2_plans_3m.json'), JSON.stringify(bt2.dailyPlans || [], null, 2));
+  atomicWrite(path.join(plansArchiveDir, 'L3_plans_3m.json'), JSON.stringify(bt3.dailyPlans || [], null, 2));
   delete bt1.dailyPlans;
   delete bt2.dailyPlans;
+  delete bt3.dailyPlans;
 
   // Live trade case replay audit (verify real historical trades score as top/secondary picks)
   const klineLookup = new Map([...universe, ...btUniverse, ...pitPool].map((s) => [s.code, s]));
@@ -783,27 +812,35 @@ async function main() {
       }
     }
   }
-  // Re-score today's L1 & L2 with real L0 mainline context (anchored single source of truth!)
+  // Re-score today's L1, L2 & L3 with real L0 mainline context (anchored single source of truth!)
   const l1MainlineScored = [];
   const l2MainlineScored = [];
+  const l3MainlineScored = [];
   for (const stock of universe) {
     const idx = stock.klines.length - 1;
     const mlInfo = stockMainlineMap.get(stock.code) || null;
+    const matchedMls = stockAllMainlinesMap.get(stock.code) || [];
     const s1 = scoreStockL1At(stock, idx, lhbMap.get(stock.code) || null, mlInfo);
     if (s1) { s1.note = stock.note; l1MainlineScored.push(s1); }
     const s2 = scoreStockL2At(stock, idx, mlInfo);
     if (s2) { s2.note = stock.note; l2MainlineScored.push(s2); }
+    const s3 = scoreStockL3At(stock, idx, mlInfo, matchedMls);
+    if (s3) { s3.note = stock.note; l3MainlineScored.push(s3); }
   }
   l1MainlineScored.sort(sortDet); l1MainlineScored.forEach((x, i) => { x.rank = i + 1; });
   l2MainlineScored.sort(sortDet); l2MainlineScored.forEach((x, i) => { x.rank = i + 1; });
+  l3MainlineScored.sort(sortDet); l3MainlineScored.forEach((x, i) => { x.rank = i + 1; });
   l1Ranked.length = 0; l1Ranked.push(...l1MainlineScored);
   l2Ranked.length = 0; l2Ranked.push(...l2MainlineScored);
+  l3Ranked.length = 0; l3Ranked.push(...l3MainlineScored);
   logicHitMap.clear();
   addHits(l1Ranked, 'L1');
   addHits(l2Ranked, 'L2');
+  addHits(l3Ranked, 'L3');
   attachResonance(l1Ranked, 'L1');
   attachResonance(l2Ranked, 'L2');
-  for (const item of [...l1Ranked, ...l2Ranked]) {
+  attachResonance(l3Ranked, 'L3');
+  for (const item of [...l1Ranked, ...l2Ranked, ...l3Ranked]) {
     const mls = stockAllMainlinesMap.get(item.code) || [];
     item.matchedMainlines = mls;
     item.isMultiMainline = mls.length >= 2;
@@ -838,10 +875,11 @@ async function main() {
       const prevKlines = {};
       const prevL1 = [];
       const prevL2 = [];
+      const prevL3 = [];
 
       // Collect meta from prev snapshot + today's universe (for names/industries/notes)
       const prevMetaMap = new Map();
-      for (const r of [...(prevSnap.rankings?.L1 || []), ...(prevSnap.rankings?.L2 || []), ...l1Ranked, ...l2Ranked]) {
+      for (const r of [...(prevSnap.rankings?.L1 || []), ...(prevSnap.rankings?.L2 || []), ...(prevSnap.rankings?.L3 || []), ...l1Ranked, ...l2Ranked, ...l3Ranked]) {
         if (!prevMetaMap.has(r.code) && r.name && r.name !== r.code) prevMetaMap.set(r.code, r);
       }
 
@@ -862,6 +900,27 @@ async function main() {
         });
         prevL1.push(...attachNextPct(prevSnap.rankings.L1));
         prevL2.push(...attachNextPct(prevSnap.rankings.L2));
+        if (prevSnap.rankings?.L3?.length) {
+          prevL3.push(...attachNextPct(prevSnap.rankings.L3));
+        } else {
+          for (const code of prevCodeSet) {
+            const rawKl = prevSnap.klines?.[code] || uniByCode.get(code)?.klines || pitByCode.get(code)?.klines;
+            if (!Array.isArray(rawKl)) continue;
+            const cutKl = rawKl.filter((k) => k.date <= prevDate);
+            if (cutKl.length < 25 || cutKl[cutKl.length - 1].date !== prevDate) continue;
+            const meta = prevMetaMap.get(code) || {};
+            const stObj = {
+              code, name: meta.name || code, industry: meta.industry || '热点主线',
+              floatCapYi: meta.floatCapYi || 0, note: meta.note || '', klines: cutKl
+            };
+            if (stObj.name === stObj.code) continue;
+            const tBar = todayCloseMap.get(code);
+            const nextDayPct = tBar && tBar.date === latestDate ? tBar.pct : null;
+            const s3 = scoreStockL3At(stObj, cutKl.length - 1, null, []);
+            if (s3) { s3.note = stObj.note; s3.nextDayPct = nextDayPct; prevL3.push(s3); }
+          }
+          prevL3.sort(sortDet); prevL3.forEach((x, i) => { x.rank = i + 1; });
+        }
       } else {
         for (const code of prevCodeSet) {
           const rawKl = prevSnap.klines?.[code] || uniByCode.get(code)?.klines || pitByCode.get(code)?.klines;
@@ -885,24 +944,29 @@ async function main() {
           if (s1) { s1.note = stObj.note; s1.nextDayPct = nextDayPct; prevL1.push(s1); }
           const s2 = scoreStockL2At(stObj, pIdx);
           if (s2) { s2.note = stObj.note; s2.nextDayPct = nextDayPct; prevL2.push(s2); }
+          const s3 = scoreStockL3At(stObj, pIdx, null, []);
+          if (s3) { s3.note = stObj.note; s3.nextDayPct = nextDayPct; prevL3.push(s3); }
           if (!klineMap[code]) prevKlines[code] = cutKl;
         }
         prevL1.sort(sortDet); prevL1.forEach((x, i) => { x.rank = i + 1; });
         prevL2.sort(sortDet); prevL2.forEach((x, i) => { x.rank = i + 1; });
+        prevL3.sort(sortDet); prevL3.forEach((x, i) => { x.rank = i + 1; });
       }
 
       // Attach multi-logic resonance tags for yesterday too
       const prevHits = new Map();
       for (const x of prevL1) if (x.score >= 70) prevHits.set(x.code, ['L1']);
       for (const x of prevL2) if (x.score >= 70) prevHits.set(x.code, [...(prevHits.get(x.code) || []), 'L2']);
+      for (const x of prevL3) if (x.score >= 70) prevHits.set(x.code, [...(prevHits.get(x.code) || []), 'L3']);
       for (const x of prevL1) { const h = prevHits.get(x.code) || ['L1']; x.matchedLogics = h.includes('L1') ? h : ['L1', ...h]; x.isMultiLogic = x.matchedLogics.length > 1; }
       for (const x of prevL2) { const h = prevHits.get(x.code) || ['L2']; x.matchedLogics = h.includes('L2') ? h : ['L2', ...h]; x.isMultiLogic = x.matchedLogics.length > 1; }
+      for (const x of prevL3) { const h = prevHits.get(x.code) || ['L3']; x.matchedLogics = h.includes('L3') ? h : ['L3', ...h]; x.isMultiLogic = x.matchedLogics.length > 1; }
 
       // Keep yesterday's re-scored rankings in sync with the backtest's prevDate entry too!
-      archivedRankingsByDate.set(prevDate, { L1: prevL1, L2: prevL2 });
+      archivedRankingsByDate.set(prevDate, { L1: prevL1, L2: prevL2, L3: prevL3 });
       prevDay = {
         tradeDate: prevDate,
-        rankings: { L1: prevL1, L2: prevL2 },
+        rankings: { L1: prevL1, L2: prevL2, L3: prevL3 },
         klines: prevKlines
       };
     } catch { /* ignore unreadable prev snapshot */ }
@@ -939,10 +1003,10 @@ async function main() {
     mainlines,
     logics: registry.logics,
     activeLogicId: 'L1',
-    plans: buildPlans(latestDate, l1Ranked, l2Ranked, bt1, bt2),
-    backtests: { L1: bt1, L2: bt2 },
+    plans: buildPlans(latestDate, l1Ranked, l2Ranked, l3Ranked, bt1, bt2, bt3),
+    backtests: { L1: bt1, L2: bt2, L3: bt3 },
     caseReplays,
-    rankings: { L1: l1Ranked, L2: l2Ranked },
+    rankings: { L1: l1Ranked, L2: l2Ranked, L3: l3Ranked },
     prevDay,
     mainlineKlines,
     klines: klineMap
@@ -968,7 +1032,7 @@ async function main() {
     ...l2Ranked.slice(0, 6).map((s) => `| #${s.rank} | **${s.score}** | ${s.name}(${s.code}) | ${s.close} (${s.pct >= 0 ? '+' : ''}${s.pct}%) | ${s.sweetSpot} | ${s.confirmPrice} | ${s.stopLoss} | ${s.resistance} (+${s.resistancePct}%) | ${s.spaceTag} |`)
   ];
   atomicWrite(path.join(PROJECT_ROOT, '复盘预案与回测记录.md'), mdLines.join('\n') + '\n');
-  console.log(`[小小复盘] 完成：L1(拔神) ${l1Ranked.length}只 / L2(小小主板) ${l2Ranked.length}只，已写入 ${latestDate} 唯一快照。`);
+  console.log(`[小小复盘] 完成：L1(拔神) ${l1Ranked.length}只 / L2(小小主板) ${l2Ranked.length}只 / L3(主线猎手) ${l3Ranked.length}只，已写入 ${latestDate} 唯一快照。`);
 }
 
 main().catch((err) => {

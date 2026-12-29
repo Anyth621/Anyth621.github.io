@@ -7,6 +7,7 @@
 - [L0_通用交易规则.md](file:///d:/Data/md/oc/profile/Quantitative_Trading/L0_通用交易规则.md) — 全局底座：A 股通用交易与风控规则（T+1/涨跌停/停牌/ST/税费/主线集群定义、预案窗口与三层锚定规范，不可单独用于复盘）
 - [L1_拔神操作逻辑.md](file:///d:/Data/md/oc/profile/Quantitative_Trading/L1_拔神操作逻辑.md) — 第一套逻辑 **`拔神（测试）`**：游资周期、席位溢价、半仓单元制、`2-2-2` 持筹做T战法说明书（已迭代至 `v1.8`）
 - [L2_小小操作逻辑.md](file:///d:/Data/md/oc/profile/Quantitative_Trading/L2_小小操作逻辑.md) — 第二套逻辑 **`小小`**：仅做主板 × 主线模式A/B(技术面加分) × 模式C EXPMA安全波段 × 五重降回撤离场铁律说明书（**`v1.0.00` 正式定版 · 100% 零锚定纯自主**）
+- [L3_主线猎手操作逻辑.md](file:///d:/Data/md/oc/profile/Quantitative_Trading/L3_主线猎手操作逻辑.md) — 第三套逻辑 **`主线猎手`**：基于 `2026-10 ~ 2026-12` 实盘交割单建档（全主线龙头 × 多波段反复做 × 闲置仓位 T+0 可转债/ETF 套利，`v0.1` 仅记录）
 - [复盘预案与回测记录.md](file:///d:/Data/md/oc/profile/Quantitative_Trading/复盘预案与回测记录.md) — 自动生成的最新盘前/盘后预案与近一月真实回测摘要
 - [progress.md](file:///d:/Data/md/oc/profile/progress.md) — 项目建设与阶段进度记录
 
