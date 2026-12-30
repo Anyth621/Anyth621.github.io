@@ -1298,12 +1298,12 @@
     "date": "2026-11-20",
     "logicId": "L2",
     "regime": "主线模式A/B",
-    "summary": "主线模式A/B(技术面加分)：重点 证通电子(89分·甜点5.85/止损5.59)、九阳股份(80分)，聚焦1~3只留仓做T。",
+    "summary": "主线模式A/B(技术面加分)：重点 证通电子(83分·甜点5.85/止损5.59)、九阳股份(80分)，聚焦1~3只留仓做T。",
     "topRanked": [
       {
         "code": "002197",
         "name": "证通电子",
-        "score": 89,
+        "score": 83,
         "tag": "冲板洗盘低吸",
         "sweetSpot": 5.85,
         "confirmPrice": 6.73,
@@ -2271,6 +2271,41 @@
         "sweetSpot": 14.4,
         "confirmPrice": 15.09,
         "stopLoss": 13.3
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "logicId": "L2",
+    "regime": "主线模式A/B",
+    "summary": "主线模式A/B(技术面加分)：重点 兰石重装(99分·甜点6.81/止损6.29)、神州信息(99分)，聚焦1~3只留仓做T。",
+    "topRanked": [
+      {
+        "code": "603169",
+        "name": "兰石重装",
+        "score": 99,
+        "tag": "一进二主升",
+        "sweetSpot": 6.81,
+        "confirmPrice": 7.13,
+        "stopLoss": 6.29
+      },
+      {
+        "code": "000555",
+        "name": "神州信息",
+        "score": 99,
+        "tag": "冲板洗盘低吸",
+        "sweetSpot": 13.93,
+        "confirmPrice": 16.42,
+        "stopLoss": 13.3
+      },
+      {
+        "code": "600271",
+        "name": "航天信息",
+        "score": 94,
+        "tag": "一进二预演",
+        "sweetSpot": 7.55,
+        "confirmPrice": 7.91,
+        "stopLoss": 6.97
       }
     ]
   }

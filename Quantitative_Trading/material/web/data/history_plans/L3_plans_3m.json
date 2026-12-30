@@ -2185,6 +2185,15 @@
         "stopLoss": 19.48
       },
       {
+        "code": "300674",
+        "name": "宇信科技",
+        "score": 77,
+        "tag": "主线核心主升",
+        "sweetSpot": 21.68,
+        "confirmPrice": 23.45,
+        "stopLoss": 20.88
+      },
+      {
         "code": "002724",
         "name": "海洋王",
         "score": 75,
@@ -2192,15 +2201,6 @@
         "sweetSpot": 13.58,
         "confirmPrice": 14.3,
         "stopLoss": 12.93
-      },
-      {
-        "code": "003029",
-        "name": "吉大正元",
-        "score": 74,
-        "tag": "主线核心主升",
-        "sweetSpot": 23.18,
-        "confirmPrice": 27.4,
-        "stopLoss": 22.07
       }
     ]
   },
@@ -2271,6 +2271,41 @@
         "sweetSpot": 12.57,
         "confirmPrice": 13.24,
         "stopLoss": 11.97
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "logicId": "L3",
+    "regime": "主线猎手",
+    "summary": "主线猎手聚焦：首选 金帝股份(91分·止损33.73)，空余仓位可留意可转债/ETF T+0套利。",
+    "topRanked": [
+      {
+        "code": "603270",
+        "name": "金帝股份",
+        "score": 91,
+        "tag": "主线总龙加速",
+        "sweetSpot": 35.43,
+        "confirmPrice": 37.31,
+        "stopLoss": 33.73
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "score": 86,
+        "tag": "主线核心主升",
+        "sweetSpot": 20.49,
+        "confirmPrice": 23.02,
+        "stopLoss": 19.51
+      },
+      {
+        "code": "300369",
+        "name": "绿盟科技",
+        "score": 85,
+        "tag": "主线核心主升",
+        "sweetSpot": 16.99,
+        "confirmPrice": 18.64,
+        "stopLoss": 16.37
       }
     ]
   }

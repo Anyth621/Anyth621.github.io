@@ -177,7 +177,7 @@
     const html = selectable.map((lg) => {
       const active = lg.id === state.logicId ? 'active' : '';
       const ph = lg.status === 'placeholder' ? 'placeholder' : '';
-      const displayName = lg.id === 'L1' ? '拔神（测试）' : lg.name;
+      const displayName = lg.name;
       const subHtml = `
         <div class="logic-accordion-sub ${lg.id === state.logicId ? 'open' : ''}" data-parent-logic="${lg.id}">
           <button type="button" class="acc-sub-btn" data-acc-logic="${lg.id}" data-acc-view="rankings">个股打分排行</button>
@@ -728,7 +728,7 @@
         }).join('')
       : `<li><span class="muted">暂无上一交易日盘前预案存档（次日更新后自动启用逐笔验证）。</span></li>`;
 
-    const displayName = state.logicId === 'L1' ? '拔神（测试）' : '小小';
+    const displayName = (DATA.logics.find((l) => l.id === state.logicId)?.name) || state.logicId;
     // Merge stock-specific risk / T+0 instructions right into each stock's execution bubble
     const getStockHint = (f) => {
       if (state.logicId === 'L1') {
@@ -931,7 +931,7 @@
 
     box.innerHTML = `
       <div class="card">
-        <div class="card-header"><span>${lg.id} · ${lg.id === 'L1' ? '拔神（测试）' : lg.name}（核心铁律与实盘复现）</span><span class="muted">已继承 L0 通用规则 · ${lg.docFile}</span></div>
+        <div class="card-header"><span>${lg.id} · ${lg.name}（核心铁律与实盘复现）</span><span class="muted">已继承 L0 通用规则 · ${lg.docFile}</span></div>
         <div class="plan-summary" style="margin-bottom:10px;padding:7px 10px;font-size:12px;">
           <strong>隔离边界：</strong>仅继承 <code>L0_通用交易规则.md</code>（T+1 / 涨停禁买 / 跌停禁卖 / 停牌与ST过滤 / 佣金印花税 / 防同日回购 / 仓位≤100%），与其余逻辑严格隔离、互不读取。
         </div>

@@ -86,7 +86,7 @@ function buildPlans(latestDate, l1, l2, l3, bt1, bt2, bt3) {
   return {
     L1: {
       preMarket: {
-        title: '拔神（测试） · 盘前竞价与执行预案',
+        title: '神秘人（测试） · 盘前竞价与执行预案',
         date: latestDate,
         summary: '网安/量子铺摊子过开、高度有限，大概率轮动上板走强趋势：维持 电科网安/263/太极或东信 2-2-2 持筹（网安锁仓，4成活仓日内做T）；关注老周期（东海洋/海洋王）与新周期跷跷板回流。圣诞外围休市窗口：若普涨找强上强或弱分歧机器人核心；若大分歧，机器人先看宇树再决定是否介入。',
         focusList: l1.slice(0, 5).map((s) => ({
@@ -96,7 +96,7 @@ function buildPlans(latestDate, l1, l2, l3, bt1, bt2, bt3) {
         riskChecklist: []
       },
       postMarket: {
-        title: '拔神（测试） · 盘后验证与形态复盘',
+        title: '神秘人（测试） · 盘后验证与形态复盘',
         date: latestDate,
         summary: '12/24盘后复盘：恒宝/天融信一字，东信叠加四重BUFF开盘不及预期且反复炸板，砸盘王格局、彩田路主动加仓；高换手接力出榜且彩田路不主动卖出即可延续趋势。老周期东海洋伪三板、海洋王六天四板，留意跷跷板切换。',
         seatHighlights: []
@@ -590,7 +590,7 @@ async function main() {
   pitPool.sort((a, b) => a.code.localeCompare(b.code));
 
   // Completely decoupled independent T+1 simulators (PERMANENT fixed start 2026-09-21 & strict endDate <= latestDate!)
-  const bt1 = simulateL1Bashen(pitPool, historicalLhbByDate, 180, '2026-09-21', archivedRankingsByDate, latestDate);
+  const bt1 = simulateL1Bashen(pitPool, historicalLhbByDate, 180, '2026-11-23', archivedRankingsByDate, latestDate);
   const bt2 = simulateL2Xiaoxiao(pitPool, 180, '2026-09-21', archivedRankingsByDate, latestDate);
   const bt3 = simulateL3Hunter(pitPool, 180, '2026-09-21', archivedRankingsByDate, latestDate);
 
